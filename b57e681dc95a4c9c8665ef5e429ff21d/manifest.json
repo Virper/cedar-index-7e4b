@@ -76,9 +76,9 @@
 			"sha256": "0e4f909c3610d3b3b3ee930bcff5fd2587da0e154bc0151190fea4ff892950dc"
 		},
 		"endgame_schedule.json": {
-			"bytes": 5896,
-			"path": "data/endgame_schedule-ca5c3d961336f47169d731bb3a2a4d8f75f597f53b06ac34b6295d8799c3e989.json",
-			"sha256": "ca5c3d961336f47169d731bb3a2a4d8f75f597f53b06ac34b6295d8799c3e989"
+			"bytes": 183088,
+			"path": "data/endgame_schedule-4ae078cfda889864bb1e6f850a5bc19d0771de6c72a5cea7b678eeb234124fc7.json",
+			"sha256": "4ae078cfda889864bb1e6f850a5bc19d0771de6c72a5cea7b678eeb234124fc7"
 		},
 		"game_version.json": {
 			"bytes": 254,
@@ -142,6 +142,6 @@
 		}
 	},
 	"notes": "Reviewed reference update for Genshin 7.2. See catalog sources; manually maintained totals may retain older baselines.",
-	"revision": "2026-11-10.154608",
+	"revision": "2026-11-16.125608",
 	"schema_version": 1
 }
