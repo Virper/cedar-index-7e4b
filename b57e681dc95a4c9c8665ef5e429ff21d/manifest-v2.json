@@ -81,9 +81,9 @@
 			"sha256": "0e4f909c3610d3b3b3ee930bcff5fd2587da0e154bc0151190fea4ff892950dc"
 		},
 		"endgame_schedule.json": {
-			"bytes": 183088,
-			"path": "data/endgame_schedule-4ae078cfda889864bb1e6f850a5bc19d0771de6c72a5cea7b678eeb234124fc7.json",
-			"sha256": "4ae078cfda889864bb1e6f850a5bc19d0771de6c72a5cea7b678eeb234124fc7"
+			"bytes": 186060,
+			"path": "data/endgame_schedule-8952b14bb753f89614acf62254dccb02544288ed46be799962a2febe35ee36af.json",
+			"sha256": "8952b14bb753f89614acf62254dccb02544288ed46be799962a2febe35ee36af"
 		},
 		"game_version.json": {
 			"bytes": 254,
@@ -153,6 +153,6 @@
 		"path": "recognition/27cef2ebb46aad4b08ee50629a2562364277de20c33df7a92cfebc244c1afc92.zip",
 		"sha256": "27cef2ebb46aad4b08ee50629a2562364277de20c33df7a92cfebc244c1afc92"
 	},
-	"revision": "2026-11-16.125608",
+	"revision": "2026-11-28.204901",
 	"schema_version": 1
 }

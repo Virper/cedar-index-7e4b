@@ -1,0 +1,7793 @@
+{
+  "schema_version": 1,
+  "primogem_events": [],
+  "wish_banners": [
+    {
+      "id": "7.2-phase-1-mitya",
+      "type": "301",
+      "title": "Myriad Patterns Unfold",
+      "featured": [
+        "Mitya"
+      ],
+      "featured4": [
+        "Valeriy",
+        "Charlotte",
+        "Rosaria"
+      ],
+      "start": 1793761200,
+      "start_by_server": [
+        1793761200,
+        1793761200,
+        1793761200,
+        1793761200
+      ],
+      "end_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
+      "version": "7.2"
+    },
+    {
+      "id": "7.2-phase-1-furina",
+      "type": "301",
+      "title": "Chanson of Many Waters",
+      "featured": [
+        "Furina"
+      ],
+      "featured4": [
+        "Valeriy",
+        "Charlotte",
+        "Rosaria"
+      ],
+      "start": 1793761200,
+      "start_by_server": [
+        1793761200,
+        1793761200,
+        1793761200,
+        1793761200
+      ],
+      "end_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
+      "version": "7.2"
+    },
+    {
+      "id": "7.2-phase-1-weapons",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Starsealed Edict",
+        "Splendor of Tranquil Waters"
+      ],
+      "featured4": [
+        "The Dockhand's Assistant",
+        "Prospector's Drill",
+        "Dawning Frost",
+        "Rainslasher",
+        "Rust"
+      ],
+      "start": 1793761200,
+      "start_by_server": [
+        1793761200,
+        1793761200,
+        1793761200,
+        1793761200
+      ],
+      "end_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
+      "version": "7.2"
+    }
+  ],
+  "seasons": [
+    {
+      "id": "theater-2026-10-01",
+      "mode": "Theater",
+      "server": 0,
+      "start": 1790845200,
+      "end": 1793523600,
+      "valid_until": 1793523600,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Cryo",
+        "Anemo"
+      ]
+    },
+    {
+      "id": "theater-2026-10-01",
+      "mode": "Theater",
+      "server": 1,
+      "start": 1790823600,
+      "end": 1793502000,
+      "valid_until": 1793502000,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Cryo",
+        "Anemo"
+      ]
+    },
+    {
+      "id": "theater-2026-10-01",
+      "mode": "Theater",
+      "server": 2,
+      "start": 1790798400,
+      "end": 1793476800,
+      "valid_until": 1793476800,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Cryo",
+        "Anemo"
+      ]
+    },
+    {
+      "id": "theater-2026-10-01",
+      "mode": "Theater",
+      "server": 3,
+      "start": 1790798400,
+      "end": 1793476800,
+      "valid_until": 1793476800,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Cryo",
+        "Anemo"
+      ]
+    },
+    {
+      "id": "theater-2026-11-01",
+      "mode": "Theater",
+      "server": 0,
+      "start": 1793523600,
+      "end": 1796115600,
+      "valid_until": 1796115600,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Electro",
+        "Geo"
+      ]
+    },
+    {
+      "id": "theater-2026-11-01",
+      "mode": "Theater",
+      "server": 1,
+      "start": 1793502000,
+      "end": 1796094000,
+      "valid_until": 1796094000,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Electro",
+        "Geo"
+      ]
+    },
+    {
+      "id": "theater-2026-11-01",
+      "mode": "Theater",
+      "server": 2,
+      "start": 1793476800,
+      "end": 1796068800,
+      "valid_until": 1796068800,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Electro",
+        "Geo"
+      ]
+    },
+    {
+      "id": "theater-2026-11-01",
+      "mode": "Theater",
+      "server": 3,
+      "start": 1793476800,
+      "end": 1796068800,
+      "valid_until": 1796068800,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": [
+        "Hydro",
+        "Electro",
+        "Geo"
+      ]
+    },
+    {
+      "id": "abyss-2026-10-16",
+      "mode": "Abyss",
+      "server": 0,
+      "start": 1792141200,
+      "end": 1794819600,
+      "valid_until": 1794819600,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": []
+    },
+    {
+      "id": "abyss-2026-10-16",
+      "mode": "Abyss",
+      "server": 1,
+      "start": 1792119600,
+      "end": 1794798000,
+      "valid_until": 1794798000,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": []
+    },
+    {
+      "id": "abyss-2026-10-16",
+      "mode": "Abyss",
+      "server": 2,
+      "start": 1792094400,
+      "end": 1794772800,
+      "valid_until": 1794772800,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": []
+    },
+    {
+      "id": "abyss-2026-10-16",
+      "mode": "Abyss",
+      "server": 3,
+      "start": 1792094400,
+      "end": 1794772800,
+      "valid_until": 1794772800,
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166383",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-09-30",
+      "mode": "Stygian",
+      "server": 0,
+      "start": 1790780400,
+      "end": 1793696400,
+      "valid_until": 1793696400,
+      "source": "https://wikiwiki.jp/genshinwiki/%E5%B9%BD%E5%A2%83%E3%81%AE%E6%BF%80%E6%88%A6",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-09-30",
+      "mode": "Stygian",
+      "server": 1,
+      "start": 1790758800,
+      "end": 1793674800,
+      "valid_until": 1793674800,
+      "source": "https://wikiwiki.jp/genshinwiki/%E5%B9%BD%E5%A2%83%E3%81%AE%E6%BF%80%E6%88%A6",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-09-30",
+      "mode": "Stygian",
+      "server": 2,
+      "start": 1790733600,
+      "end": 1793649600,
+      "valid_until": 1793649600,
+      "source": "https://wikiwiki.jp/genshinwiki/%E5%B9%BD%E5%A2%83%E3%81%AE%E6%BF%80%E6%88%A6",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-09-30",
+      "mode": "Stygian",
+      "server": 3,
+      "start": 1790733600,
+      "end": 1793649600,
+      "valid_until": 1793649600,
+      "source": "https://wikiwiki.jp/genshinwiki/%E5%B9%BD%E5%A2%83%E3%81%AE%E6%BF%80%E6%88%A6",
+      "elements": []
+    },
+    {
+      "id": "abyss-2026-11-16",
+      "mode": "Abyss",
+      "server": 0,
+      "start": 1794819600,
+      "end": 1797411600,
+      "valid_until": 1797411600,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": []
+    },
+    {
+      "id": "abyss-2026-11-16",
+      "mode": "Abyss",
+      "server": 1,
+      "start": 1794798000,
+      "end": 1797390000,
+      "valid_until": 1797390000,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": []
+    },
+    {
+      "id": "abyss-2026-11-16",
+      "mode": "Abyss",
+      "server": 2,
+      "start": 1794772800,
+      "end": 1797364800,
+      "valid_until": 1797364800,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": []
+    },
+    {
+      "id": "abyss-2026-11-16",
+      "mode": "Abyss",
+      "server": 3,
+      "start": 1794772800,
+      "end": 1797364800,
+      "valid_until": 1797364800,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-11-11",
+      "mode": "Stygian",
+      "server": 0,
+      "start": 1794409200,
+      "end": 1797325200,
+      "valid_until": 1797325200,
+      "source": "https://hoyobuild.com/en/genshin/news/stygian-onslaught-7-2",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-11-11",
+      "mode": "Stygian",
+      "server": 1,
+      "start": 1794387600,
+      "end": 1797303600,
+      "valid_until": 1797303600,
+      "source": "https://hoyobuild.com/en/genshin/news/stygian-onslaught-7-2",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-11-11",
+      "mode": "Stygian",
+      "server": 2,
+      "start": 1794362400,
+      "end": 1797278400,
+      "valid_until": 1797278400,
+      "source": "https://hoyobuild.com/en/genshin/news/stygian-onslaught-7-2",
+      "elements": []
+    },
+    {
+      "id": "stygian-2026-11-11",
+      "mode": "Stygian",
+      "server": 3,
+      "start": 1794362400,
+      "end": 1797278400,
+      "valid_until": 1797278400,
+      "source": "https://hoyobuild.com/en/genshin/news/stygian-onslaught-7-2",
+      "elements": []
+    },
+    {
+      "id": "theater-2026-12-01",
+      "mode": "Theater",
+      "server": 0,
+      "start": 1796115600,
+      "end": 1798794000,
+      "valid_until": 1798794000,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": [
+        "Pyro",
+        "Hydro",
+        "Geo"
+      ]
+    },
+    {
+      "id": "theater-2026-12-01",
+      "mode": "Theater",
+      "server": 1,
+      "start": 1796094000,
+      "end": 1798772400,
+      "valid_until": 1798772400,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": [
+        "Pyro",
+        "Hydro",
+        "Geo"
+      ]
+    },
+    {
+      "id": "theater-2026-12-01",
+      "mode": "Theater",
+      "server": 2,
+      "start": 1796068800,
+      "end": 1798747200,
+      "valid_until": 1798747200,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": [
+        "Pyro",
+        "Hydro",
+        "Geo"
+      ]
+    },
+    {
+      "id": "theater-2026-12-01",
+      "mode": "Theater",
+      "server": 3,
+      "start": 1796068800,
+      "end": 1798747200,
+      "valid_until": 1798747200,
+      "source": "https://github.com/KQM-git/GINews/blob/52271f6e0e58963e959bfe61f82fff57d2d30443/archive/22014.md",
+      "elements": [
+        "Pyro",
+        "Hydro",
+        "Geo"
+      ]
+    }
+  ],
+  "wish_banner_history": [
+    {
+      "id": "paimon-dbaec14e1006abc56b",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Aquila Favonia",
+        "Amos' Bow"
+      ],
+      "featured4": [
+        "The Flute",
+        "The Bell",
+        "The Widsith",
+        "The Stringless",
+        "Favonius Lance"
+      ],
+      "start": 1601222400,
+      "start_by_server": [
+        1601222400,
+        1601222400,
+        1601222400,
+        1601222400
+      ],
+      "end_by_server": [
+        1603062000,
+        1603040400,
+        1603015200,
+        1603015200
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.0"
+    },
+    {
+      "id": "paimon-ec2f2ac8e929cb7ce6",
+      "type": "301",
+      "title": "Ballad in Goblets",
+      "featured": [
+        "Venti"
+      ],
+      "featured4": [
+        "Barbara",
+        "Fischl",
+        "Xiangling"
+      ],
+      "start": 1601222400,
+      "start_by_server": [
+        1601222400,
+        1601222400,
+        1601222400,
+        1601222400
+      ],
+      "end_by_server": [
+        1603062000,
+        1603040400,
+        1603015200,
+        1603015200
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.0"
+    },
+    {
+      "id": "paimon-9a0bd1b9f13ae74f8b",
+      "type": "301",
+      "title": "Sparkling Steps",
+      "featured": [
+        "Klee"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Sucrose",
+        "Noelle"
+      ],
+      "start": 1603188000,
+      "start_by_server": [
+        1603234800,
+        1603213200,
+        1603188000,
+        1603188000
+      ],
+      "end_by_server": [
+        1605042000,
+        1605020400,
+        1604995200,
+        1604995200
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.0"
+    },
+    {
+      "id": "paimon-ac21a18c854a04207e",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Lost Prayer to the Sacred Winds",
+        "Wolf's Gravestone"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "Sacrificial Bow",
+        "Sacrificial Greatsword",
+        "Sacrificial Fragments",
+        "Dragon's Bane"
+      ],
+      "start": 1603188000,
+      "start_by_server": [
+        1603234800,
+        1603213200,
+        1603188000,
+        1603188000
+      ],
+      "end_by_server": [
+        1605042000,
+        1605020400,
+        1604995200,
+        1604995200
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.0"
+    },
+    {
+      "id": "paimon-2e0832e8a3d98f034e",
+      "type": "301",
+      "title": "Farewell of Snezhnaya",
+      "featured": [
+        "Tartaglia"
+      ],
+      "featured4": [
+        "Ningguang",
+        "Beidou",
+        "Diona"
+      ],
+      "start": 1605045600,
+      "start_by_server": [
+        1605045600,
+        1605045600,
+        1605045600,
+        1605045600
+      ],
+      "end_by_server": [
+        1606856400,
+        1606834800,
+        1606809600,
+        1606809600
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.1"
+    },
+    {
+      "id": "paimon-3e7f97cbd161c6f02d",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Skyward Harp",
+        "Memory of Dust"
+      ],
+      "featured4": [
+        "The Flute",
+        "Rainslasher",
+        "Eye of Perception",
+        "Rust",
+        "Favonius Lance"
+      ],
+      "start": 1605045600,
+      "start_by_server": [
+        1605045600,
+        1605045600,
+        1605045600,
+        1605045600
+      ],
+      "end_by_server": [
+        1606856400,
+        1606834800,
+        1606809600,
+        1606809600
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.1"
+    },
+    {
+      "id": "paimon-a3d12126c0624b1735",
+      "type": "301",
+      "title": "Gentry of Hermitage",
+      "featured": [
+        "Zhongli"
+      ],
+      "featured4": [
+        "Xinyan",
+        "Razor",
+        "Chongyun"
+      ],
+      "start": 1606816800,
+      "start_by_server": [
+        1606863600,
+        1606842000,
+        1606816800,
+        1606816800
+      ],
+      "end_by_server": [
+        1608667200,
+        1608645600,
+        1608620400,
+        1608620400
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.1"
+    },
+    {
+      "id": "paimon-e3f6c36ad207785ffc",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Vortex Vanquisher",
+        "The Unforged"
+      ],
+      "featured4": [
+        "Lion's Roar",
+        "The Bell",
+        "Favonius Codex",
+        "Favonius Warbow",
+        "Dragon's Bane"
+      ],
+      "start": 1606816800,
+      "start_by_server": [
+        1606863600,
+        1606842000,
+        1606816800,
+        1606816800
+      ],
+      "end_by_server": [
+        1608667200,
+        1608645600,
+        1608620400,
+        1608620400
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.1"
+    },
+    {
+      "id": "paimon-42153556c103c6bfe6",
+      "type": "301",
+      "title": "Secretum Secretorum",
+      "featured": [
+        "Albedo"
+      ],
+      "featured4": [
+        "Fischl",
+        "Bennett",
+        "Sucrose"
+      ],
+      "start": 1608674400,
+      "start_by_server": [
+        1608674400,
+        1608674400,
+        1608674400,
+        1608674400
+      ],
+      "end_by_server": [
+        1610485200,
+        1610463600,
+        1610438400,
+        1610438400
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.2"
+    },
+    {
+      "id": "paimon-4ea1eef32835100bd6",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Summit Shaper",
+        "Skyward Atlas"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Sacrificial Fragments",
+        "The Stringless"
+      ],
+      "start": 1608674400,
+      "start_by_server": [
+        1608674400,
+        1608674400,
+        1608674400,
+        1608674400
+      ],
+      "end_by_server": [
+        1610485200,
+        1610463600,
+        1610438400,
+        1610438400
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.2"
+    },
+    {
+      "id": "paimon-08ab924dd0ff3067f5",
+      "type": "301",
+      "title": "Adrift in the Harbor",
+      "featured": [
+        "Ganyu"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Xiangling",
+        "Noelle"
+      ],
+      "start": 1610445600,
+      "start_by_server": [
+        1610492400,
+        1610470800,
+        1610445600,
+        1610445600
+      ],
+      "end_by_server": [
+        1612296000,
+        1612274400,
+        1612249200,
+        1612249200
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.2"
+    },
+    {
+      "id": "paimon-44f1897f826c95178d",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Amos' Bow",
+        "Skyward Pride"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "The Bell",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Favonius Warbow"
+      ],
+      "start": 1610445600,
+      "start_by_server": [
+        1610492400,
+        1610470800,
+        1610445600,
+        1610445600
+      ],
+      "end_by_server": [
+        1612296000,
+        1612274400,
+        1612249200,
+        1612249200
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.2"
+    },
+    {
+      "id": "paimon-b2baf764c761c5a420",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Primordial Jade Winged-Spear",
+        "Primordial Jade Cutter"
+      ],
+      "featured4": [
+        "The Flute",
+        "Sacrificial Greatsword",
+        "Rust",
+        "Eye of Perception",
+        "Favonius Lance"
+      ],
+      "start": 1612303200,
+      "start_by_server": [
+        1612303200,
+        1612303200,
+        1612303200,
+        1612303200
+      ],
+      "end_by_server": [
+        1614114000,
+        1614092400,
+        1614067200,
+        1614067200
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.3"
+    },
+    {
+      "id": "paimon-fde7df002280b5aa2d",
+      "type": "301",
+      "title": "Invitation to Mundane Life",
+      "featured": [
+        "Xiao"
+      ],
+      "featured4": [
+        "Diona",
+        "Xinyan",
+        "Beidou"
+      ],
+      "start": 1612303200,
+      "start_by_server": [
+        1612303200,
+        1612303200,
+        1612303200,
+        1612303200
+      ],
+      "end_by_server": [
+        1613595600,
+        1613574000,
+        1613548800,
+        1613548800
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.3"
+    },
+    {
+      "id": "paimon-c0f5ac3b9cdeff2bb5",
+      "type": "301",
+      "title": "Dance of Lanterns",
+      "featured": [
+        "Keqing"
+      ],
+      "featured4": [
+        "Barbara",
+        "Bennett",
+        "Ningguang"
+      ],
+      "start": 1613556000,
+      "start_by_server": [
+        1613602800,
+        1613581200,
+        1613556000,
+        1613556000
+      ],
+      "end_by_server": [
+        1614718800,
+        1614697200,
+        1614672000,
+        1614672000
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.3"
+    },
+    {
+      "id": "paimon-6ae53119ea789f1eae",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Wolf's Gravestone",
+        "Staff of Homa"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Lithic Spear",
+        "Lion's Roar",
+        "Sacrificial Bow",
+        "The Widsith"
+      ],
+      "start": 1614074400,
+      "start_by_server": [
+        1614121200,
+        1614099600,
+        1614074400,
+        1614074400
+      ],
+      "end_by_server": [
+        1615924800,
+        1615903200,
+        1615878000,
+        1615878000
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.3"
+    },
+    {
+      "id": "paimon-5126465a162c85faf8",
+      "type": "301",
+      "title": "Moment of Bloom",
+      "featured": [
+        "Hu Tao"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Xiangling",
+        "Chongyun"
+      ],
+      "start": 1614679200,
+      "start_by_server": [
+        1614726000,
+        1614704400,
+        1614679200,
+        1614679200
+      ],
+      "end_by_server": [
+        1615924800,
+        1615903200,
+        1615878000,
+        1615878000
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.3"
+    },
+    {
+      "id": "paimon-40057b55f3f21d70fc",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Elegy for the End",
+        "Skyward Blade"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Wine and Song",
+        "Favonius Greatsword",
+        "Favonius Warbow",
+        "Dragon's Bane"
+      ],
+      "start": 1615932000,
+      "start_by_server": [
+        1615932000,
+        1615932000,
+        1615932000,
+        1615932000
+      ],
+      "end_by_server": [
+        1617742800,
+        1617721200,
+        1617696000,
+        1617696000
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.4"
+    },
+    {
+      "id": "paimon-543f9e8c57f807a6c3",
+      "type": "301",
+      "title": "Ballad in Goblets",
+      "featured": [
+        "Venti"
+      ],
+      "featured4": [
+        "Sucrose",
+        "Razor",
+        "Noelle"
+      ],
+      "start": 1615932000,
+      "start_by_server": [
+        1615932000,
+        1615932000,
+        1615932000,
+        1615932000
+      ],
+      "end_by_server": [
+        1617742800,
+        1617721200,
+        1617696000,
+        1617696000
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.4"
+    },
+    {
+      "id": "paimon-3ab0c6d216084acc5f",
+      "type": "301",
+      "title": "Farewell of Snezhnaya",
+      "featured": [
+        "Tartaglia"
+      ],
+      "featured4": [
+        "Rosaria",
+        "Fischl",
+        "Barbara"
+      ],
+      "start": 1617703200,
+      "start_by_server": [
+        1617750000,
+        1617728400,
+        1617703200,
+        1617703200
+      ],
+      "end_by_server": [
+        1619553600,
+        1619532000,
+        1619506800,
+        1619506800
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.4"
+    },
+    {
+      "id": "paimon-848885cf2b29783b56",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Skyward Harp",
+        "Lost Prayer to the Sacred Winds"
+      ],
+      "featured4": [
+        "Alley Hunter",
+        "Favonius Codex",
+        "Favonius Lance",
+        "Sacrificial Greatsword",
+        "Favonius Sword"
+      ],
+      "start": 1617703200,
+      "start_by_server": [
+        1617750000,
+        1617728400,
+        1617703200,
+        1617703200
+      ],
+      "end_by_server": [
+        1619553600,
+        1619532000,
+        1619506800,
+        1619506800
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.4"
+    },
+    {
+      "id": "paimon-41ab4c8277af6f74c6",
+      "type": "301",
+      "title": "Gentry of Hermitage",
+      "featured": [
+        "Zhongli"
+      ],
+      "featured4": [
+        "Yanfei",
+        "Noelle",
+        "Diona"
+      ],
+      "start": 1619560800,
+      "start_by_server": [
+        1619560800,
+        1619560800,
+        1619560800,
+        1619560800
+      ],
+      "end_by_server": [
+        1621378799,
+        1621357199,
+        1621331999,
+        1621331999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.5"
+    },
+    {
+      "id": "paimon-962ee0a645f0e65284",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Summit Shaper",
+        "Memory of Dust"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Lithic Spear",
+        "Sacrificial Bow",
+        "Eye of Perception",
+        "The Flute"
+      ],
+      "start": 1619560800,
+      "start_by_server": [
+        1619560800,
+        1619560800,
+        1619560800,
+        1619560800
+      ],
+      "end_by_server": [
+        1621378799,
+        1621357199,
+        1621331999,
+        1621331999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.5"
+    },
+    {
+      "id": "paimon-65297fc9dcfdb14920",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Song of Broken Pines",
+        "Aquila Favonia"
+      ],
+      "featured4": [
+        "Rust",
+        "Sacrificial Fragments",
+        "Dragon's Bane",
+        "Rainslasher",
+        "Sacrificial Sword"
+      ],
+      "start": 1621332000,
+      "start_by_server": [
+        1621378800,
+        1621357200,
+        1621332000,
+        1621332000
+      ],
+      "end_by_server": [
+        1623182400,
+        1623160800,
+        1623135600,
+        1623135600
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.5"
+    },
+    {
+      "id": "paimon-8d980c2f3016d4ba42",
+      "type": "301",
+      "title": "Born of Ocean Swell",
+      "featured": [
+        "Eula"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Beidou",
+        "Xinyan"
+      ],
+      "start": 1621332000,
+      "start_by_server": [
+        1621378800,
+        1621357200,
+        1621332000,
+        1621332000
+      ],
+      "end_by_server": [
+        1623182400,
+        1623160800,
+        1623135600,
+        1623135600
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.5"
+    },
+    {
+      "id": "paimon-0425001954674f16a6",
+      "type": "301",
+      "title": "Sparkling Steps",
+      "featured": [
+        "Klee"
+      ],
+      "featured4": [
+        "Fischl",
+        "Sucrose",
+        "Barbara"
+      ],
+      "start": 1623189600,
+      "start_by_server": [
+        1623189600,
+        1623189600,
+        1623189600,
+        1623189600
+      ],
+      "end_by_server": [
+        1625007599,
+        1624985999,
+        1624960799,
+        1624960799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.6"
+    },
+    {
+      "id": "paimon-e9392b0136425c0fc7",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Lost Prayer to the Sacred Winds",
+        "Skyward Pride"
+      ],
+      "featured4": [
+        "Mitternachts Waltz",
+        "Lion's Roar",
+        "The Bell",
+        "Favonius Lance",
+        "The Widsith"
+      ],
+      "start": 1623189600,
+      "start_by_server": [
+        1623189600,
+        1623189600,
+        1623189600,
+        1623189600
+      ],
+      "end_by_server": [
+        1625007599,
+        1624985999,
+        1624960799,
+        1624960799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.6"
+    },
+    {
+      "id": "paimon-0fce65c3607548aeaf",
+      "type": "301",
+      "title": "Leaves in the Wind",
+      "featured": [
+        "Kaedehara Kazuha"
+      ],
+      "featured4": [
+        "Bennett",
+        "Razor",
+        "Rosaria"
+      ],
+      "start": 1624960800,
+      "start_by_server": [
+        1625007600,
+        1624986000,
+        1624960800,
+        1624960800
+      ],
+      "end_by_server": [
+        1626811199,
+        1626789599,
+        1626764399,
+        1626764399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.6"
+    },
+    {
+      "id": "paimon-a9a2e830853fd89f09",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Freedom-Sworn",
+        "Skyward Atlas"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Wine and Song",
+        "Alley Hunter",
+        "Favonius Greatsword",
+        "Dragon's Bane"
+      ],
+      "start": 1624960800,
+      "start_by_server": [
+        1625007600,
+        1624986000,
+        1624960800,
+        1624960800
+      ],
+      "end_by_server": [
+        1626811199,
+        1626789599,
+        1626764399,
+        1626764399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "1.6"
+    },
+    {
+      "id": "paimon-0e5acd98578813ef5c",
+      "type": "301",
+      "title": "The Herons Court",
+      "featured": [
+        "Kamisato Ayaka"
+      ],
+      "featured4": [
+        "Chongyun",
+        "Ningguang",
+        "Yanfei"
+      ],
+      "start": 1626818400,
+      "start_by_server": [
+        1626818400,
+        1626818400,
+        1626818400,
+        1626818400
+      ],
+      "end_by_server": [
+        1628636399,
+        1628614799,
+        1628589599,
+        1628589599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.0"
+    },
+    {
+      "id": "paimon-c00f42211d3c1857d8",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Mistsplitter Reforged",
+        "Skyward Spine"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "Sacrificial Greatsword",
+        "Favonius Lance",
+        "Favonius Codex",
+        "The Stringless"
+      ],
+      "start": 1626818400,
+      "start_by_server": [
+        1626818400,
+        1626818400,
+        1626818400,
+        1626818400
+      ],
+      "end_by_server": [
+        1628636399,
+        1628614799,
+        1628589599,
+        1628589599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.0"
+    },
+    {
+      "id": "paimon-45d8596da3f65d3b36",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Thundering Pulse",
+        "Skyward Blade"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "Rainslasher",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "Favonius Warbow"
+      ],
+      "start": 1628589600,
+      "start_by_server": [
+        1628636400,
+        1628614800,
+        1628589600,
+        1628589600
+      ],
+      "end_by_server": [
+        1630439999,
+        1630418399,
+        1630393199,
+        1630393199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.0"
+    },
+    {
+      "id": "paimon-54f0f52f8598669a83",
+      "type": "301",
+      "title": "Tapestry of Golden Flames",
+      "featured": [
+        "Yoimiya"
+      ],
+      "featured4": [
+        "Sayu",
+        "Diona",
+        "Xinyan"
+      ],
+      "start": 1628589600,
+      "start_by_server": [
+        1628636400,
+        1628614800,
+        1628589600,
+        1628589600
+      ],
+      "end_by_server": [
+        1630439999,
+        1630418399,
+        1630393199,
+        1630393199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.0"
+    },
+    {
+      "id": "paimon-23220d982ad821538b",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Engulfing Lightning",
+        "The Unforged"
+      ],
+      "featured4": [
+        "Lion's Roar",
+        "The Bell",
+        "Favonius Lance",
+        "The Widsith",
+        "Sacrificial Bow"
+      ],
+      "start": 1630447200,
+      "start_by_server": [
+        1630447200,
+        1630447200,
+        1630447200,
+        1630447200
+      ],
+      "end_by_server": [
+        1632265199,
+        1632243599,
+        1632218399,
+        1632218399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.1"
+    },
+    {
+      "id": "paimon-eba7e8bb9ba5c6ac2d",
+      "type": "301",
+      "title": "Reign of Serenity",
+      "featured": [
+        "Raiden Shogun"
+      ],
+      "featured4": [
+        "Xiangling",
+        "Sucrose",
+        "Kujou Sara"
+      ],
+      "start": 1630447200,
+      "start_by_server": [
+        1630447200,
+        1630447200,
+        1630447200,
+        1630447200
+      ],
+      "end_by_server": [
+        1632265199,
+        1632243599,
+        1632218399,
+        1632218399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.1"
+    },
+    {
+      "id": "paimon-5d36710f25db3bce21",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Primordial Jade Cutter",
+        "Everlasting Moonglow"
+      ],
+      "featured4": [
+        "The Flute",
+        "Favonius Greatsword",
+        "Dragon's Bane",
+        "Favonius Codex",
+        "The Stringless"
+      ],
+      "start": 1632218400,
+      "start_by_server": [
+        1632265200,
+        1632243600,
+        1632218400,
+        1632218400
+      ],
+      "end_by_server": [
+        1634068799,
+        1634047199,
+        1634021999,
+        1634021999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.1"
+    },
+    {
+      "id": "paimon-c0bcadb4af0d6f899e",
+      "type": "301",
+      "title": "Drifting Luminescence",
+      "featured": [
+        "Sangonomiya Kokomi"
+      ],
+      "featured4": [
+        "Rosaria",
+        "Beidou",
+        "Xingqiu"
+      ],
+      "start": 1632218400,
+      "start_by_server": [
+        1632265200,
+        1632243600,
+        1632218400,
+        1632218400
+      ],
+      "end_by_server": [
+        1634068799,
+        1634047199,
+        1634021999,
+        1634021999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.1"
+    },
+    {
+      "id": "paimon-37cd750231d4de0647",
+      "type": "301",
+      "title": "Farewell of Snezhnaya",
+      "featured": [
+        "Tartaglia"
+      ],
+      "featured4": [
+        "Ningguang",
+        "Chongyun",
+        "Yanfei"
+      ],
+      "start": 1634076000,
+      "start_by_server": [
+        1634076000,
+        1634076000,
+        1634076000,
+        1634076000
+      ],
+      "end_by_server": [
+        1635893999,
+        1635872399,
+        1635847199,
+        1635847199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.2"
+    },
+    {
+      "id": "paimon-977a3ee3f83c8bc4ea",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Polar Star",
+        "Memory of Dust"
+      ],
+      "featured4": [
+        "Akuoumaru",
+        "Favonius Sword",
+        "Favonius Lance",
+        "Eye of Perception",
+        "Rust"
+      ],
+      "start": 1634076000,
+      "start_by_server": [
+        1634076000,
+        1634076000,
+        1634076000,
+        1634076000
+      ],
+      "end_by_server": [
+        1635893999,
+        1635872399,
+        1635847199,
+        1635847199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.2"
+    },
+    {
+      "id": "paimon-7c1c6867f2ea72063c",
+      "type": "301",
+      "title": "Moment of Bloom",
+      "featured": [
+        "Hu Tao"
+      ],
+      "featured4": [
+        "Thoma",
+        "Diona",
+        "Sayu"
+      ],
+      "start": 1635847200,
+      "start_by_server": [
+        1635894000,
+        1635872400,
+        1635847200,
+        1635847200
+      ],
+      "end_by_server": [
+        1637697599,
+        1637675999,
+        1637650799,
+        1637650799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.2"
+    },
+    {
+      "id": "paimon-f5601c09b814ee1316",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Staff of Homa",
+        "Elegy for the End"
+      ],
+      "featured4": [
+        "Wavebreaker's Fin",
+        "Mouun's Moon",
+        "Sacrificial Sword",
+        "Rainslasher",
+        "The Widsith"
+      ],
+      "start": 1635847200,
+      "start_by_server": [
+        1635894000,
+        1635872400,
+        1635847200,
+        1635847200
+      ],
+      "end_by_server": [
+        1637697599,
+        1637675999,
+        1637650799,
+        1637650799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.2"
+    },
+    {
+      "id": "paimon-a8d98f751b1314e98e",
+      "type": "301",
+      "title": "Secretum Secretorum",
+      "featured": [
+        "Albedo",
+        "Eula"
+      ],
+      "featured4": [
+        "Rosaria",
+        "Noelle",
+        "Bennett"
+      ],
+      "start": 1637704800,
+      "start_by_server": [
+        1637704800,
+        1637704800,
+        1637704800,
+        1637704800
+      ],
+      "end_by_server": [
+        1639522799,
+        1639501199,
+        1639475999,
+        1639475999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.3"
+    },
+    {
+      "id": "paimon-dcea92ed842d1b71ad",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Freedom-Sworn",
+        "Song of Broken Pines"
+      ],
+      "featured4": [
+        "Wine and Song",
+        "Alley Hunter",
+        "Lion's Roar",
+        "Sacrificial Greatsword",
+        "Dragon's Bane"
+      ],
+      "start": 1637704800,
+      "start_by_server": [
+        1637704800,
+        1637704800,
+        1637704800,
+        1637704800
+      ],
+      "end_by_server": [
+        1639522799,
+        1639501199,
+        1639475999,
+        1639475999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.3"
+    },
+    {
+      "id": "paimon-a526c2b4fd6c957e64",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Redhorn Stonethresher",
+        "Skyward Harp"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Mitternachts Waltz",
+        "The Bell",
+        "Favonius Lance",
+        "Sacrificial Fragments"
+      ],
+      "start": 1639476000,
+      "start_by_server": [
+        1639476000,
+        1639476000,
+        1639476000,
+        1639476000
+      ],
+      "end_by_server": [
+        1641337199,
+        1641315599,
+        1641290399,
+        1641290399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.3"
+    },
+    {
+      "id": "paimon-ce6d3f4312fcbb720c",
+      "type": "301",
+      "title": "Oni's Royale",
+      "featured": [
+        "Arataki Itto"
+      ],
+      "featured4": [
+        "Gorou",
+        "Xiangling",
+        "Barbara"
+      ],
+      "start": 1639476000,
+      "start_by_server": [
+        1639522800,
+        1639501200,
+        1639476000,
+        1639476000
+      ],
+      "end_by_server": [
+        1641337199,
+        1641315599,
+        1641290399,
+        1641290399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.3"
+    },
+    {
+      "id": "paimon-0962c5b676216eb0db",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Calamity Queller",
+        "Primordial Jade Winged-Spear"
+      ],
+      "featured4": [
+        "Lithic Spear",
+        "The Flute",
+        "Favonius Greatsword",
+        "The Widsith",
+        "Favonius Warbow"
+      ],
+      "start": 1641333600,
+      "start_by_server": [
+        1641333600,
+        1641333600,
+        1641333600,
+        1641333600
+      ],
+      "end_by_server": [
+        1643151599,
+        1643129999,
+        1643104799,
+        1643104799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.4"
+    },
+    {
+      "id": "paimon-79adc3a41880094b82",
+      "type": "301",
+      "title": "The Transcendent One Returns",
+      "featured": [
+        "Shenhe",
+        "Xiao"
+      ],
+      "featured4": [
+        "Yun Jin",
+        "Ningguang",
+        "Chongyun"
+      ],
+      "start": 1641333600,
+      "start_by_server": [
+        1641333600,
+        1641333600,
+        1641333600,
+        1641333600
+      ],
+      "end_by_server": [
+        1643151599,
+        1643129999,
+        1643104799,
+        1643104799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.4"
+    },
+    {
+      "id": "paimon-33246f564423d51c37",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Amos' Bow",
+        "Vortex Vanquisher"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Favonius Sword",
+        "Dragon's Bane",
+        "Favonius Codex",
+        "Sacrificial Bow"
+      ],
+      "start": 1643104800,
+      "start_by_server": [
+        1643151600,
+        1643130000,
+        1643104800,
+        1643104800
+      ],
+      "end_by_server": [
+        1644955199,
+        1644933599,
+        1644908399,
+        1644908399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.4"
+    },
+    {
+      "id": "paimon-a7a0eb3d34cc2d5a7c",
+      "type": "301",
+      "title": "Gentry of Hermitage",
+      "featured": [
+        "Zhongli",
+        "Ganyu"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Beidou",
+        "Yanfei"
+      ],
+      "start": 1643104800,
+      "start_by_server": [
+        1643151600,
+        1643130000,
+        1643104800,
+        1643104800
+      ],
+      "end_by_server": [
+        1644955199,
+        1644933599,
+        1644908399,
+        1644908399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.4"
+    },
+    {
+      "id": "paimon-3834b7a80341d7c6a6",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Kagura's Verity",
+        "Primordial Jade Cutter"
+      ],
+      "featured4": [
+        "Wavebreaker's Fin",
+        "Sacrificial Sword",
+        "Rainslasher",
+        "Eye of Perception",
+        "The Stringless"
+      ],
+      "start": 1644962400,
+      "start_by_server": [
+        1644962400,
+        1644962400,
+        1644962400,
+        1644962400
+      ],
+      "end_by_server": [
+        1646780399,
+        1646758799,
+        1646733599,
+        1646733599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.5"
+    },
+    {
+      "id": "paimon-69b26bd57a61080d8b",
+      "type": "301",
+      "title": "Everbloom Violet",
+      "featured": [
+        "Yae Miko"
+      ],
+      "featured4": [
+        "Thoma",
+        "Diona",
+        "Fischl"
+      ],
+      "start": 1644962400,
+      "start_by_server": [
+        1644962400,
+        1644962400,
+        1644962400,
+        1644962400
+      ],
+      "end_by_server": [
+        1646780399,
+        1646758799,
+        1646733599,
+        1646733599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.5"
+    },
+    {
+      "id": "paimon-48e34e6449c91cefd9",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Engulfing Lightning",
+        "Everlasting Moonglow"
+      ],
+      "featured4": [
+        "Akuoumaru",
+        "Mouun's Moon",
+        "Lion's Roar",
+        "Favonius Lance",
+        "Sacrificial Fragments"
+      ],
+      "start": 1646733600,
+      "start_by_server": [
+        1646780400,
+        1646758800,
+        1646733600,
+        1646733600
+      ],
+      "end_by_server": [
+        1648583999,
+        1648562399,
+        1648537199,
+        1648537199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.5"
+    },
+    {
+      "id": "paimon-e376eadbfa7baa4857",
+      "type": "301",
+      "title": "Reign of Serenity",
+      "featured": [
+        "Raiden Shogun",
+        "Sangonomiya Kokomi"
+      ],
+      "featured4": [
+        "Bennett",
+        "Xinyan",
+        "Kujou Sara"
+      ],
+      "start": 1646733600,
+      "start_by_server": [
+        1646780400,
+        1646758800,
+        1646733600,
+        1646733600
+      ],
+      "end_by_server": [
+        1648583999,
+        1648562399,
+        1648537199,
+        1648537199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.5"
+    },
+    {
+      "id": "paimon-a399927c5d45bbb7b4",
+      "type": "301",
+      "title": "Azure Excursion",
+      "featured": [
+        "Kamisato Ayato",
+        "Venti"
+      ],
+      "featured4": [
+        "Yun Jin",
+        "Xiangling",
+        "Sucrose"
+      ],
+      "start": 1648591200,
+      "start_by_server": [
+        1648591200,
+        1648591200,
+        1648591200,
+        1648591200
+      ],
+      "end_by_server": [
+        1650409199,
+        1650387599,
+        1650362399,
+        1650362399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.6"
+    },
+    {
+      "id": "paimon-de9092060317e1825d",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Haran Geppaku Futsu",
+        "Elegy for the End"
+      ],
+      "featured4": [
+        "The Flute",
+        "Sacrificial Greatsword",
+        "Dragon's Bane",
+        "The Widsith",
+        "Rust"
+      ],
+      "start": 1648591200,
+      "start_by_server": [
+        1648591200,
+        1648591200,
+        1648591200,
+        1648591200
+      ],
+      "end_by_server": [
+        1650409199,
+        1650387599,
+        1650362399,
+        1650362399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.6"
+    },
+    {
+      "id": "paimon-926098f13e52685f7c",
+      "type": "301",
+      "title": "The Herons Court",
+      "featured": [
+        "Kamisato Ayaka"
+      ],
+      "featured4": [
+        "Sayu",
+        "Razor",
+        "Rosaria"
+      ],
+      "start": 1650362400,
+      "start_by_server": [
+        1650409200,
+        1650387600,
+        1650362400,
+        1650362400
+      ],
+      "end_by_server": [
+        1653947999,
+        1653947999,
+        1653947999,
+        1653947999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.6"
+    },
+    {
+      "id": "paimon-94e6b9009f99671ac6",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Mistsplitter Reforged",
+        "The Unforged"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "The Bell",
+        "Favonius Lance",
+        "Favonius Codex",
+        "Favonius Warbow"
+      ],
+      "start": 1650362400,
+      "start_by_server": [
+        1650409200,
+        1650387600,
+        1650362400,
+        1650362400
+      ],
+      "end_by_server": [
+        1653947999,
+        1653947999,
+        1653947999,
+        1653947999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.6"
+    },
+    {
+      "id": "paimon-cd7584f852ba47716e",
+      "type": "301",
+      "title": "Discerner of Enigmas",
+      "featured": [
+        "Yelan",
+        "Xiao"
+      ],
+      "featured4": [
+        "Barbara",
+        "Noelle",
+        "Yanfei"
+      ],
+      "start": 1653958800,
+      "start_by_server": [
+        1653958800,
+        1653958800,
+        1653958800,
+        1653958800
+      ],
+      "end_by_server": [
+        1655852399,
+        1655830799,
+        1655805599,
+        1655805599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.7"
+    },
+    {
+      "id": "paimon-f3df162b5584e20b73",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Aqua Simulacra",
+        "Primordial Jade Winged-Spear"
+      ],
+      "featured4": [
+        "Lithic Spear",
+        "Sacrificial Sword",
+        "Favonius Greatsword",
+        "Eye of Perception",
+        "Sacrificial Bow"
+      ],
+      "start": 1653958800,
+      "start_by_server": [
+        1653958800,
+        1653958800,
+        1653958800,
+        1653958800
+      ],
+      "end_by_server": [
+        1655852399,
+        1655830799,
+        1655805599,
+        1655805599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.7"
+    },
+    {
+      "id": "paimon-275bb33dcf934e3fdf",
+      "type": "301",
+      "title": "Oni's Royale",
+      "featured": [
+        "Arataki Itto"
+      ],
+      "featured4": [
+        "Chongyun",
+        "Gorou",
+        "Kuki Shinobu"
+      ],
+      "start": 1655805600,
+      "start_by_server": [
+        1655852400,
+        1655830800,
+        1655805600,
+        1655805600
+      ],
+      "end_by_server": [
+        1657655999,
+        1657634399,
+        1657609199,
+        1657609199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.7"
+    },
+    {
+      "id": "paimon-b5eb370f6761525e1a",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Redhorn Stonethresher",
+        "Memory of Dust"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Lion's Roar",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "The Stringless"
+      ],
+      "start": 1655805600,
+      "start_by_server": [
+        1655852400,
+        1655830800,
+        1655805600,
+        1655805600
+      ],
+      "end_by_server": [
+        1657655999,
+        1657634399,
+        1657609199,
+        1657609199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.7"
+    },
+    {
+      "id": "paimon-3aa277a474f1d15c6a",
+      "type": "301",
+      "title": "Leaves in the Wind",
+      "featured": [
+        "Kaedehara Kazuha",
+        "Klee"
+      ],
+      "featured4": [
+        "Ningguang",
+        "Thoma",
+        "Shikanoin Heizou"
+      ],
+      "start": 1657663200,
+      "start_by_server": [
+        1657663200,
+        1657663200,
+        1657663200,
+        1657663200
+      ],
+      "end_by_server": [
+        1659481199,
+        1659459599,
+        1659434399,
+        1659434399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.8"
+    },
+    {
+      "id": "paimon-4d1082a108fbc2780c",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Freedom-Sworn",
+        "Lost Prayer to the Sacred Winds"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Mitternachts Waltz",
+        "Rainslasher",
+        "Favonius Lance",
+        "The Widsith"
+      ],
+      "start": 1657663200,
+      "start_by_server": [
+        1657663200,
+        1657663200,
+        1657663200,
+        1657663200
+      ],
+      "end_by_server": [
+        1659481199,
+        1659459599,
+        1659434399,
+        1659434399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.8"
+    },
+    {
+      "id": "paimon-4119de38ff7c69b9c1",
+      "type": "301",
+      "title": "Tapestry of Golden Flames",
+      "featured": [
+        "Yoimiya"
+      ],
+      "featured4": [
+        "Yun Jin",
+        "Xinyan",
+        "Bennett"
+      ],
+      "start": 1659434400,
+      "start_by_server": [
+        1659481200,
+        1659459600,
+        1659434400,
+        1659434400
+      ],
+      "end_by_server": [
+        1661284799,
+        1661263199,
+        1661237999,
+        1661237999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.8"
+    },
+    {
+      "id": "paimon-6e306ea3fc385f5b20",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Thundering Pulse",
+        "Summit Shaper"
+      ],
+      "featured4": [
+        "Wine and Song",
+        "Alley Hunter",
+        "The Flute",
+        "Sacrificial Greatsword",
+        "Dragon's Bane"
+      ],
+      "start": 1659434400,
+      "start_by_server": [
+        1659481200,
+        1659459600,
+        1659434400,
+        1659434400
+      ],
+      "end_by_server": [
+        1661284799,
+        1661263199,
+        1661237999,
+        1661237999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "2.8"
+    },
+    {
+      "id": "paimon-badfa962ca260a5e98",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Hunter's Path",
+        "Vortex Vanquisher"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "The Bell",
+        "Favonius Lance",
+        "Favonius Codex",
+        "The Stringless"
+      ],
+      "start": 1661292000,
+      "start_by_server": [
+        1661292000,
+        1661292000,
+        1661292000,
+        1661292000
+      ],
+      "end_by_server": [
+        1662764399,
+        1662742799,
+        1662717599,
+        1662717599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.0"
+    },
+    {
+      "id": "paimon-dac4a0688de67a0456",
+      "type": "301",
+      "title": "Viridescent Vigil",
+      "featured": [
+        "Tighnari",
+        "Zhongli"
+      ],
+      "featured4": [
+        "Collei",
+        "Fischl",
+        "Diona"
+      ],
+      "start": 1661292000,
+      "start_by_server": [
+        1661292000,
+        1661292000,
+        1661292000,
+        1661292000
+      ],
+      "end_by_server": [
+        1662764399,
+        1662742799,
+        1662717599,
+        1662717599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.0"
+    },
+    {
+      "id": "paimon-45de339bac1931236e",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Amos' Bow",
+        "Everlasting Moonglow"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "Favonius Greatsword",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Rust"
+      ],
+      "start": 1662717600,
+      "start_by_server": [
+        1662764400,
+        1662742800,
+        1662717600,
+        1662717600
+      ],
+      "end_by_server": [
+        1664308799,
+        1664287199,
+        1664261999,
+        1664261999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.0"
+    },
+    {
+      "id": "paimon-6dd975c55a61e17814",
+      "type": "301",
+      "title": "Adrift in the Harbor",
+      "featured": [
+        "Ganyu",
+        "Sangonomiya Kokomi"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Sucrose",
+        "Dori"
+      ],
+      "start": 1662717600,
+      "start_by_server": [
+        1662764400,
+        1662742800,
+        1662717600,
+        1662717600
+      ],
+      "end_by_server": [
+        1664308799,
+        1664287199,
+        1664261999,
+        1664261999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.0"
+    },
+    {
+      "id": "paimon-5f2106c4de92f7b7e3",
+      "type": "301",
+      "title": "Twilight Arbiter",
+      "featured": [
+        "Cyno",
+        "Venti"
+      ],
+      "featured4": [
+        "Sayu",
+        "Candace",
+        "Kuki Shinobu"
+      ],
+      "start": 1664316000,
+      "start_by_server": [
+        1664316000,
+        1664316000,
+        1664316000,
+        1664316000
+      ],
+      "end_by_server": [
+        1665788399,
+        1665766799,
+        1665741599,
+        1665741599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.1"
+    },
+    {
+      "id": "paimon-8a6fda0d529cba8364",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Staff of the Scarlet Sands",
+        "Elegy for the End"
+      ],
+      "featured4": [
+        "Makhaira Aquamarine",
+        "Lion's Roar",
+        "Favonius Lance",
+        "Sacrificial Fragments",
+        "Favonius Warbow"
+      ],
+      "start": 1664316000,
+      "start_by_server": [
+        1664316000,
+        1664316000,
+        1664316000,
+        1664316000
+      ],
+      "end_by_server": [
+        1665788399,
+        1665766799,
+        1665741599,
+        1665741599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.1"
+    },
+    {
+      "id": "paimon-9610aca537ca11ae9b",
+      "type": "301",
+      "title": "Twirling Lotus",
+      "featured": [
+        "Nilou",
+        "Albedo"
+      ],
+      "featured4": [
+        "Barbara",
+        "Xiangling",
+        "Beidou"
+      ],
+      "start": 1665741600,
+      "start_by_server": [
+        1665788400,
+        1665766800,
+        1665741600,
+        1665741600
+      ],
+      "end_by_server": [
+        1667332799,
+        1667311199,
+        1667285999,
+        1667285999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.1"
+    },
+    {
+      "id": "paimon-de03dcde0052a582e5",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Key of Khaj-Nisut",
+        "Primordial Jade Cutter"
+      ],
+      "featured4": [
+        "Xiphos' Moonlight",
+        "Wandering Evenstar",
+        "Rainslasher",
+        "Dragon's Bane",
+        "Sacrificial Bow"
+      ],
+      "start": 1665741600,
+      "start_by_server": [
+        1665788400,
+        1665766800,
+        1665741600,
+        1665741600
+      ],
+      "end_by_server": [
+        1667332799,
+        1667311199,
+        1667285999,
+        1667285999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.1"
+    },
+    {
+      "id": "paimon-6ab43a67b571927f70",
+      "type": "301",
+      "title": "The Moongrass' Enlightenment",
+      "featured": [
+        "Nahida",
+        "Yoimiya"
+      ],
+      "featured4": [
+        "Bennett",
+        "Razor",
+        "Noelle"
+      ],
+      "start": 1667340000,
+      "start_by_server": [
+        1667340000,
+        1667340000,
+        1667340000,
+        1667340000
+      ],
+      "end_by_server": [
+        1668812399,
+        1668790799,
+        1668765599,
+        1668765599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.2"
+    },
+    {
+      "id": "paimon-f150c586c8c1485824",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "A Thousand Floating Dreams",
+        "Thundering Pulse"
+      ],
+      "featured4": [
+        "The Flute",
+        "Sacrificial Greatsword",
+        "Favonius Lance",
+        "The Widsith",
+        "Rust"
+      ],
+      "start": 1667340000,
+      "start_by_server": [
+        1667340000,
+        1667340000,
+        1667340000,
+        1667340000
+      ],
+      "end_by_server": [
+        1668812399,
+        1668790799,
+        1668765599,
+        1668765599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.2"
+    },
+    {
+      "id": "paimon-1362203eb77063b416",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Kagura's Verity",
+        "Polar Star"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "The Bell",
+        "Dragon's Bane",
+        "Favonius Codex",
+        "The Stringless"
+      ],
+      "start": 1668765600,
+      "start_by_server": [
+        1668812400,
+        1668790800,
+        1668765600,
+        1668765600
+      ],
+      "end_by_server": [
+        1670356799,
+        1670335199,
+        1670309999,
+        1670309999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.2"
+    },
+    {
+      "id": "paimon-2f08673856c5aeb59a",
+      "type": "301",
+      "title": "Everbloom Violet",
+      "featured": [
+        "Yae Miko",
+        "Tartaglia"
+      ],
+      "featured4": [
+        "Thoma",
+        "Shikanoin Heizou",
+        "Layla"
+      ],
+      "start": 1668765600,
+      "start_by_server": [
+        1668812400,
+        1668790800,
+        1668765600,
+        1668765600
+      ],
+      "end_by_server": [
+        1670356799,
+        1670335199,
+        1670309999,
+        1670309999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.2"
+    },
+    {
+      "id": "paimon-1217cff273418ae815",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Tulaytullah's Remembrance",
+        "Redhorn Stonethresher"
+      ],
+      "featured4": [
+        "Wavebreaker's Fin",
+        "Sacrificial Sword",
+        "Favonius Greatsword",
+        "Eye of Perception",
+        "Favonius Warbow"
+      ],
+      "start": 1670364000,
+      "start_by_server": [
+        1670364000,
+        1670364000,
+        1670364000,
+        1670364000
+      ],
+      "end_by_server": [
+        1672181999,
+        1672160399,
+        1672135199,
+        1672135199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.3"
+    },
+    {
+      "id": "paimon-c8020a369455ddca51",
+      "type": "301",
+      "title": "From Ashes Reborn",
+      "featured": [
+        "Wanderer",
+        "Arataki Itto"
+      ],
+      "featured4": [
+        "Faruzan",
+        "Yanfei",
+        "Gorou"
+      ],
+      "start": 1670364000,
+      "start_by_server": [
+        1670364000,
+        1670364000,
+        1670364000,
+        1670364000
+      ],
+      "end_by_server": [
+        1672181999,
+        1672160399,
+        1672135199,
+        1672135199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.3"
+    },
+    {
+      "id": "paimon-821caf10d909fdcf42",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Engulfing Lightning",
+        "Haran Geppaku Futsu"
+      ],
+      "featured4": [
+        "Akuoumaru",
+        "Mouun's Moon",
+        "Lion's Roar",
+        "Favonius Lance",
+        "Sacrificial Fragments"
+      ],
+      "start": 1672135200,
+      "start_by_server": [
+        1672182000,
+        1672160400,
+        1672135200,
+        1672135200
+      ],
+      "end_by_server": [
+        1673985599,
+        1673963999,
+        1673938799,
+        1673938799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.3"
+    },
+    {
+      "id": "paimon-b883d90e4b4d73375b",
+      "type": "301",
+      "title": "Reign of Serenity",
+      "featured": [
+        "Raiden Shogun",
+        "Kamisato Ayato"
+      ],
+      "featured4": [
+        "Sayu",
+        "Rosaria",
+        "Kujou Sara"
+      ],
+      "start": 1672135200,
+      "start_by_server": [
+        1672182000,
+        1672160400,
+        1672135200,
+        1672135200
+      ],
+      "end_by_server": [
+        1673985599,
+        1673963999,
+        1673938799,
+        1673938799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.3"
+    },
+    {
+      "id": "paimon-ae24588865b41701b9",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Light of Foliar Incision",
+        "Primordial Jade Winged-Spear"
+      ],
+      "featured4": [
+        "Lithic Spear",
+        "The Flute",
+        "Rainslasher",
+        "The Widsith",
+        "Sacrificial Bow"
+      ],
+      "start": 1673992800,
+      "start_by_server": [
+        1673992800,
+        1673992800,
+        1673992800,
+        1673992800
+      ],
+      "end_by_server": [
+        1675810799,
+        1675789199,
+        1675763999,
+        1675763999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.4"
+    },
+    {
+      "id": "paimon-f958ff4701b593d027",
+      "type": "301",
+      "title": "Caution in Confidence",
+      "featured": [
+        "Alhaitham",
+        "Xiao"
+      ],
+      "featured4": [
+        "Xinyan",
+        "Yun Jin",
+        "Yaoyao"
+      ],
+      "start": 1673992800,
+      "start_by_server": [
+        1673992800,
+        1673992800,
+        1673992800,
+        1673992800
+      ],
+      "end_by_server": [
+        1675810799,
+        1675789199,
+        1675763999,
+        1675763999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.4"
+    },
+    {
+      "id": "paimon-4d087beee752906a19",
+      "type": "301",
+      "title": "Moment of Bloom",
+      "featured": [
+        "Hu Tao",
+        "Yelan"
+      ],
+      "featured4": [
+        "Beidou",
+        "Ningguang",
+        "Xingqiu"
+      ],
+      "start": 1675764000,
+      "start_by_server": [
+        1675810800,
+        1675789200,
+        1675764000,
+        1675764000
+      ],
+      "end_by_server": [
+        1677614399,
+        1677592799,
+        1677567599,
+        1677567599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.4"
+    },
+    {
+      "id": "paimon-b1dd228faabaeaa787",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Staff of Homa",
+        "Aqua Simulacra"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Favonius Sword",
+        "Dragon's Bane",
+        "Favonius Codex",
+        "Rust"
+      ],
+      "start": 1675764000,
+      "start_by_server": [
+        1675810800,
+        1675789200,
+        1675764000,
+        1675764000
+      ],
+      "end_by_server": [
+        1677614399,
+        1677592799,
+        1677567599,
+        1677567599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.4"
+    },
+    {
+      "id": "paimon-45331a967d572405d8",
+      "type": "301",
+      "title": "Auric Blaze",
+      "featured": [
+        "Dehya",
+        "Cyno"
+      ],
+      "featured4": [
+        "Bennett",
+        "Collei",
+        "Barbara"
+      ],
+      "start": 1677621600,
+      "start_by_server": [
+        1677621600,
+        1677621600,
+        1677621600,
+        1677621600
+      ],
+      "end_by_server": [
+        1679439599,
+        1679417999,
+        1679392799,
+        1679392799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.5"
+    },
+    {
+      "id": "paimon-dff060e757e2c38a74",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Beacon of the Reed Sea",
+        "Staff of the Scarlet Sands"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Alley Hunter",
+        "Sacrificial Greatsword",
+        "Dragon's Bane",
+        "Eye of Perception"
+      ],
+      "start": 1677621600,
+      "start_by_server": [
+        1677621600,
+        1677621600,
+        1677621600,
+        1677621600
+      ],
+      "end_by_server": [
+        1679439599,
+        1679417999,
+        1679392799,
+        1679392799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.5"
+    },
+    {
+      "id": "paimon-8f3d0d9e9efd8910e2",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Calamity Queller",
+        "Mistsplitter Reforged"
+      ],
+      "featured4": [
+        "Wine and Song",
+        "Sacrificial Sword",
+        "The Bell",
+        "Favonius Lance",
+        "Favonius Warbow"
+      ],
+      "start": 1679392800,
+      "start_by_server": [
+        1679439600,
+        1679418000,
+        1679392800,
+        1679392800
+      ],
+      "end_by_server": [
+        1681243199,
+        1681221599,
+        1681196399,
+        1681196399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.5"
+    },
+    {
+      "id": "paimon-bc35faa6bd650d5eb1",
+      "type": "301",
+      "title": "The Transcendent One Returns",
+      "featured": [
+        "Shenhe",
+        "Kamisato Ayaka"
+      ],
+      "featured4": [
+        "Diona",
+        "Sucrose",
+        "Mika"
+      ],
+      "start": 1679392800,
+      "start_by_server": [
+        1679439600,
+        1679418000,
+        1679392800,
+        1679392800
+      ],
+      "end_by_server": [
+        1681243199,
+        1681221599,
+        1681196399,
+        1681196399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.5"
+    },
+    {
+      "id": "paimon-3beadbd4d6a8434ea8",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Key of Khaj-Nisut",
+        "A Thousand Floating Dreams"
+      ],
+      "featured4": [
+        "Xiphos' Moonlight",
+        "Favonius Greatsword",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "The Stringless"
+      ],
+      "start": 1681250400,
+      "start_by_server": [
+        1681250400,
+        1681250400,
+        1681250400,
+        1681250400
+      ],
+      "end_by_server": [
+        1683068399,
+        1683046799,
+        1683021599,
+        1683021599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.6"
+    },
+    {
+      "id": "paimon-d4db4b7ef2251b52ed",
+      "type": "301",
+      "title": "The Moongrass' Enlightenment",
+      "featured": [
+        "Nahida",
+        "Nilou"
+      ],
+      "featured4": [
+        "Kuki Shinobu",
+        "Dori",
+        "Layla"
+      ],
+      "start": 1681250400,
+      "start_by_server": [
+        1681250400,
+        1681250400,
+        1681250400,
+        1681250400
+      ],
+      "end_by_server": [
+        1683068399,
+        1683046799,
+        1683021599,
+        1683021599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.6"
+    },
+    {
+      "id": "paimon-20d7cc5702d2f2a42a",
+      "type": "301",
+      "title": "Immaculate Pulse",
+      "featured": [
+        "Baizhu",
+        "Ganyu"
+      ],
+      "featured4": [
+        "Kaveh",
+        "Candace",
+        "Fischl"
+      ],
+      "start": 1683021600,
+      "start_by_server": [
+        1683068400,
+        1683046800,
+        1683021600,
+        1683021600
+      ],
+      "end_by_server": [
+        1684871999,
+        1684850399,
+        1684825199,
+        1684825199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.6"
+    },
+    {
+      "id": "paimon-7d4322e81003d3fb5e",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Jadefall's Splendor",
+        "Amos' Bow"
+      ],
+      "featured4": [
+        "Makhaira Aquamarine",
+        "Wandering Evenstar",
+        "Lion's Roar",
+        "Favonius Lance",
+        "Sacrificial Bow"
+      ],
+      "start": 1683021600,
+      "start_by_server": [
+        1683068400,
+        1683046800,
+        1683021600,
+        1683021600
+      ],
+      "end_by_server": [
+        1684871999,
+        1684850399,
+        1684825199,
+        1684825199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.6"
+    },
+    {
+      "id": "paimon-111068e301cfbb4eb5",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Thundering Pulse",
+        "Kagura's Verity"
+      ],
+      "featured4": [
+        "Akuoumaru",
+        "The Flute",
+        "Dragon's Bane",
+        "The Widsith",
+        "Rust"
+      ],
+      "start": 1684879200,
+      "start_by_server": [
+        1684879200,
+        1684879200,
+        1684879200,
+        1684879200
+      ],
+      "end_by_server": [
+        1686697199,
+        1686675599,
+        1686650399,
+        1686650399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.7"
+    },
+    {
+      "id": "paimon-2f180fe2f5481e900b",
+      "type": "301",
+      "title": "Tapestry of Golden Flames",
+      "featured": [
+        "Yoimiya",
+        "Yae Miko"
+      ],
+      "featured4": [
+        "Kirara",
+        "Yun Jin",
+        "Chongyun"
+      ],
+      "start": 1684879200,
+      "start_by_server": [
+        1684879200,
+        1684879200,
+        1684879200,
+        1684879200
+      ],
+      "end_by_server": [
+        1686697199,
+        1686675599,
+        1686650399,
+        1686650399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.7"
+    },
+    {
+      "id": "paimon-4a8945beb2fd943b9a",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Freedom-Sworn",
+        "Light of Foliar Incision"
+      ],
+      "featured4": [
+        "Wavebreaker's Fin",
+        "Mouun's Moon",
+        "Favonius Sword",
+        "Sacrificial Greatsword",
+        "Favonius Codex"
+      ],
+      "start": 1686650400,
+      "start_by_server": [
+        1686697200,
+        1686675600,
+        1686650400,
+        1686650400
+      ],
+      "end_by_server": [
+        1688500799,
+        1688479199,
+        1688453999,
+        1688453999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.7"
+    },
+    {
+      "id": "paimon-eb7f58adf0a32639c3",
+      "type": "301",
+      "title": "Caution in Confidence",
+      "featured": [
+        "Alhaitham",
+        "Kaedehara Kazuha"
+      ],
+      "featured4": [
+        "Yaoyao",
+        "Shikanoin Heizou",
+        "Xiangling"
+      ],
+      "start": 1686650400,
+      "start_by_server": [
+        1686697200,
+        1686675600,
+        1686650400,
+        1686650400
+      ],
+      "end_by_server": [
+        1688500799,
+        1688479199,
+        1688453999,
+        1688453999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.7"
+    },
+    {
+      "id": "paimon-0c344055e997f6d0e0",
+      "type": "301",
+      "title": "Born of Ocean Swell",
+      "featured": [
+        "Eula",
+        "Klee"
+      ],
+      "featured4": [
+        "Mika",
+        "Razor",
+        "Thoma"
+      ],
+      "start": 1688508000,
+      "start_by_server": [
+        1688508000,
+        1688508000,
+        1688508000,
+        1688508000
+      ],
+      "end_by_server": [
+        1690325999,
+        1690304399,
+        1690279199,
+        1690279199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.8"
+    },
+    {
+      "id": "paimon-54c9ffbdd8a26d288c",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Song of Broken Pines",
+        "Lost Prayer to the Sacred Winds"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Alley Hunter",
+        "Rainslasher",
+        "Favonius Lance",
+        "Eye of Perception"
+      ],
+      "start": 1688508000,
+      "start_by_server": [
+        1688508000,
+        1688508000,
+        1688508000,
+        1688508000
+      ],
+      "end_by_server": [
+        1690325999,
+        1690304399,
+        1690279199,
+        1690279199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.8"
+    },
+    {
+      "id": "paimon-1be5e1c0d258fecb68",
+      "type": "301",
+      "title": "Drifting Luminescence",
+      "featured": [
+        "Sangonomiya Kokomi",
+        "Wanderer"
+      ],
+      "featured4": [
+        "Yanfei",
+        "Faruzan",
+        "Rosaria"
+      ],
+      "start": 1690279200,
+      "start_by_server": [
+        1690326000,
+        1690304400,
+        1690279200,
+        1690279200
+      ],
+      "end_by_server": [
+        1692140399,
+        1692118799,
+        1692093599,
+        1692093599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.8"
+    },
+    {
+      "id": "paimon-84190dfe4bfe6ed531",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Everlasting Moonglow",
+        "Tulaytullah's Remembrance"
+      ],
+      "featured4": [
+        "Wine and Song",
+        "Lion's Roar",
+        "The Bell",
+        "Dragon's Bane",
+        "Favonius Warbow"
+      ],
+      "start": 1690279200,
+      "start_by_server": [
+        1690326000,
+        1690304400,
+        1690279200,
+        1690279200
+      ],
+      "end_by_server": [
+        1692140399,
+        1692118799,
+        1692093599,
+        1692093599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "3.8"
+    },
+    {
+      "id": "paimon-8846d45a68886cbfcd",
+      "type": "301",
+      "title": "Conjuring Chiaroscuro",
+      "featured": [
+        "Lyney",
+        "Yelan"
+      ],
+      "featured4": [
+        "Bennett",
+        "Barbara",
+        "Lynette"
+      ],
+      "start": 1692136800,
+      "start_by_server": [
+        1692136800,
+        1692136800,
+        1692136800,
+        1692136800
+      ],
+      "end_by_server": [
+        1693954799,
+        1693933199,
+        1693907999,
+        1693907999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.0"
+    },
+    {
+      "id": "paimon-f994c4837921e3e082",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "The First Great Magic",
+        "Aqua Simulacra"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Sacrificial Fragments",
+        "Sacrificial Bow"
+      ],
+      "start": 1692136800,
+      "start_by_server": [
+        1692136800,
+        1692136800,
+        1692136800,
+        1692136800
+      ],
+      "end_by_server": [
+        1693954799,
+        1693933199,
+        1693907999,
+        1693907999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.0"
+    },
+    {
+      "id": "paimon-0445f5b4fedf461d24",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Polar Star",
+        "Vortex Vanquisher"
+      ],
+      "featured4": [
+        "The Flute",
+        "Sacrificial Greatsword",
+        "Dragon's Bane",
+        "The Widsith",
+        "Rust"
+      ],
+      "start": 1693908000,
+      "start_by_server": [
+        1693954800,
+        1693933200,
+        1693908000,
+        1693908000
+      ],
+      "end_by_server": [
+        1695758399,
+        1695736799,
+        1695711599,
+        1695711599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.0"
+    },
+    {
+      "id": "paimon-3ae4c5c8abaa05e7e2",
+      "type": "301",
+      "title": "Gentry of Hermitage",
+      "featured": [
+        "Tartaglia",
+        "Zhongli"
+      ],
+      "featured4": [
+        "Freminet",
+        "Sayu",
+        "Noelle"
+      ],
+      "start": 1693908000,
+      "start_by_server": [
+        1693954800,
+        1693933200,
+        1693908000,
+        1693908000
+      ],
+      "end_by_server": [
+        1695758399,
+        1695736799,
+        1695711599,
+        1695711599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.0"
+    },
+    {
+      "id": "paimon-5348903c79678a4606",
+      "type": "301",
+      "title": "Decree of the Deeps",
+      "featured": [
+        "Neuvillette",
+        "Hu Tao"
+      ],
+      "featured4": [
+        "Fischl",
+        "Xingqiu",
+        "Diona"
+      ],
+      "start": 1695765600,
+      "start_by_server": [
+        1695765600,
+        1695765600,
+        1695765600,
+        1695765600
+      ],
+      "end_by_server": [
+        1697583599,
+        1697561999,
+        1697536799,
+        1697536799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.1"
+    },
+    {
+      "id": "paimon-ff8aff494336077efd",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Tome of the Eternal Flow",
+        "Staff of Homa"
+      ],
+      "featured4": [
+        "The Dockhand's Assistant",
+        "Portable Power Saw",
+        "Mitternachts Waltz",
+        "Favonius Lance",
+        "Favonius Codex"
+      ],
+      "start": 1695765600,
+      "start_by_server": [
+        1695765600,
+        1695765600,
+        1695765600,
+        1695765600
+      ],
+      "end_by_server": [
+        1697583599,
+        1697561999,
+        1697536799,
+        1697536799
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.1"
+    },
+    {
+      "id": "paimon-2d02412696dc8a9196",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Cashflow Supervision",
+        "Elegy for the End"
+      ],
+      "featured4": [
+        "Prospector's Drill",
+        "Range Gauge",
+        "Favonius Sword",
+        "Rainslasher",
+        "Eye of Perception"
+      ],
+      "start": 1697536800,
+      "start_by_server": [
+        1697583600,
+        1697562000,
+        1697536800,
+        1697536800
+      ],
+      "end_by_server": [
+        1699387199,
+        1699365599,
+        1699340399,
+        1699340399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.1"
+    },
+    {
+      "id": "paimon-3fba8c9237cd600347",
+      "type": "301",
+      "title": "Tempestuous Destiny",
+      "featured": [
+        "Wriothesley",
+        "Venti"
+      ],
+      "featured4": [
+        "Chongyun",
+        "Thoma",
+        "Dori"
+      ],
+      "start": 1697536800,
+      "start_by_server": [
+        1697583600,
+        1697562000,
+        1697536800,
+        1697536800
+      ],
+      "end_by_server": [
+        1699387199,
+        1699365599,
+        1699340399,
+        1699340399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.1"
+    },
+    {
+      "id": "paimon-d8087357c255d0e5b5",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Splendor of Tranquil Waters",
+        "Jadefall's Splendor"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "The Bell",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "The Stringless"
+      ],
+      "start": 1699394400,
+      "start_by_server": [
+        1699394400,
+        1699394400,
+        1699394400,
+        1699394400
+      ],
+      "end_by_server": [
+        1701212399,
+        1701190799,
+        1701165599,
+        1701165599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.2"
+    },
+    {
+      "id": "paimon-fdd326f5134abde89a",
+      "type": "301",
+      "title": "Chanson of Many Waters",
+      "featured": [
+        "Furina",
+        "Baizhu"
+      ],
+      "featured4": [
+        "Charlotte",
+        "Collei",
+        "Beidou"
+      ],
+      "start": 1699394400,
+      "start_by_server": [
+        1699394400,
+        1699394400,
+        1699394400,
+        1699394400
+      ],
+      "end_by_server": [
+        1701212399,
+        1701190799,
+        1701165599,
+        1701165599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.2"
+    },
+    {
+      "id": "paimon-83b84f838f39080a03",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Staff of the Scarlet Sands",
+        "Haran Geppaku Futsu"
+      ],
+      "featured4": [
+        "Lion's Roar",
+        "The Widsith",
+        "Favonius Warbow",
+        "Favonius Greatsword",
+        "Favonius Lance"
+      ],
+      "start": 1701165600,
+      "start_by_server": [
+        1701212400,
+        1701190800,
+        1701165600,
+        1701165600
+      ],
+      "end_by_server": [
+        1703015999,
+        1702994399,
+        1702969199,
+        1702969199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.2"
+    },
+    {
+      "id": "paimon-abd2f1f1bc2b41f1ab",
+      "type": "301",
+      "title": "Twilight Arbiter",
+      "featured": [
+        "Cyno",
+        "Kamisato Ayato"
+      ],
+      "featured4": [
+        "Kuki Shinobu",
+        "Xiangling",
+        "Kirara"
+      ],
+      "start": 1701165600,
+      "start_by_server": [
+        1701212400,
+        1701190800,
+        1701165600,
+        1701165600
+      ],
+      "end_by_server": [
+        1703015999,
+        1702994399,
+        1702969199,
+        1702969199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.2"
+    },
+    {
+      "id": "paimon-376b41bc7454ff2b0c",
+      "type": "301",
+      "title": "In the Name of the Rosula",
+      "featured": [
+        "Navia",
+        "Kamisato Ayaka"
+      ],
+      "featured4": [
+        "Sucrose",
+        "Candace",
+        "Rosaria"
+      ],
+      "start": 1703023200,
+      "start_by_server": [
+        1703023200,
+        1703023200,
+        1703023200,
+        1703023200
+      ],
+      "end_by_server": [
+        1704841199,
+        1704819599,
+        1704794399,
+        1704794399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.3"
+    },
+    {
+      "id": "paimon-c818b3cfa0519a6238",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Verdict",
+        "Mistsplitter Reforged"
+      ],
+      "featured4": [
+        "Akuoumaru",
+        "Mouun's Moon",
+        "The Flute",
+        "Dragon's Bane",
+        "Favonius Codex"
+      ],
+      "start": 1703023200,
+      "start_by_server": [
+        1703023200,
+        1703023200,
+        1703023200,
+        1703023200
+      ],
+      "end_by_server": [
+        1704841199,
+        1704819599,
+        1704794399,
+        1704794399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.3"
+    },
+    {
+      "id": "paimon-62a9db0a1fb6cfcdde",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Engulfing Lightning",
+        "Thundering Pulse"
+      ],
+      "featured4": [
+        "Wavebreaker's Fin",
+        "Favonius Sword",
+        "Rainslasher",
+        "Eye of Perception",
+        "Rust"
+      ],
+      "start": 1704794400,
+      "start_by_server": [
+        1704841200,
+        1704819600,
+        1704794400,
+        1704794400
+      ],
+      "end_by_server": [
+        1706644740,
+        1706623140,
+        1706597940,
+        1706597940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.3"
+    },
+    {
+      "id": "paimon-f7d054a605808ee0fc",
+      "type": "301",
+      "title": "Reign of Serenity",
+      "featured": [
+        "Raiden Shogun",
+        "Yoimiya"
+      ],
+      "featured4": [
+        "Bennett",
+        "Kujou Sara",
+        "Chevreuse"
+      ],
+      "start": 1704794400,
+      "start_by_server": [
+        1704841200,
+        1704819600,
+        1704794400,
+        1704794400
+      ],
+      "end_by_server": [
+        1706644740,
+        1706623140,
+        1706597940,
+        1706597940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.3"
+    },
+    {
+      "id": "paimon-8a748e987c2f65ed4b",
+      "type": "301",
+      "title": "The Crane Soars Skyward",
+      "featured": [
+        "Xianyun",
+        "Nahida"
+      ],
+      "featured4": [
+        "Gaming",
+        "Faruzan",
+        "Noelle"
+      ],
+      "start": 1706652000,
+      "start_by_server": [
+        1706652000,
+        1706652000,
+        1706652000,
+        1706652000
+      ],
+      "end_by_server": [
+        1708469940,
+        1708448340,
+        1708423140,
+        1708423140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.4"
+    },
+    {
+      "id": "paimon-b51147651671d6cb65",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Crane's Echoing Call",
+        "A Thousand Floating Dreams"
+      ],
+      "featured4": [
+        "Lithic Spear",
+        "Sacrificial Sword",
+        "Sacrificial Greatsword",
+        "Sacrificial Fragments",
+        "Sacrificial Bow"
+      ],
+      "start": 1706652000,
+      "start_by_server": [
+        1706652000,
+        1706652000,
+        1706652000,
+        1706652000
+      ],
+      "end_by_server": [
+        1708469940,
+        1708448340,
+        1708423140,
+        1708423140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.4"
+    },
+    {
+      "id": "paimon-8b66df43cfac2fb96a",
+      "type": "301",
+      "title": "Invitation to Mundane Life",
+      "featured": [
+        "Xiao",
+        "Yae Miko"
+      ],
+      "featured4": [
+        "Yaoyao",
+        "Xinyan",
+        "Ningguang"
+      ],
+      "start": 1708423200,
+      "start_by_server": [
+        1708470000,
+        1708448400,
+        1708423200,
+        1708423200
+      ],
+      "end_by_server": [
+        1710273540,
+        1710251940,
+        1710226740,
+        1710226740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.4"
+    },
+    {
+      "id": "paimon-f50fad1bfaaf8f6808",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Primordial Jade Winged-Spear",
+        "Kagura's Verity"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Lion's Roar",
+        "Favonius Lance",
+        "The Widsith",
+        "The Stringless"
+      ],
+      "start": 1708423200,
+      "start_by_server": [
+        1708470000,
+        1708448400,
+        1708423200,
+        1708423200
+      ],
+      "end_by_server": [
+        1710273540,
+        1710251940,
+        1710226740,
+        1710226740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.4"
+    },
+    {
+      "id": "paimon-a200b3d43086362edb",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Uraku Misugiri",
+        "Redhorn Stonethresher"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Alley Hunter",
+        "The Bell",
+        "Dragon's Bane",
+        "Favonius Codex"
+      ],
+      "start": 1710280800,
+      "start_by_server": [
+        1710280800,
+        1710280800,
+        1710280800,
+        1710280800
+      ],
+      "end_by_server": [
+        1712098740,
+        1712077140,
+        1712051940,
+        1712051940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.5"
+    },
+    {
+      "id": "paimon-b0edb2312c69b367eb",
+      "type": "301",
+      "title": "Of Silken Clouds Woven",
+      "featured": [
+        "Chiori",
+        "Arataki Itto"
+      ],
+      "featured4": [
+        "Yun Jin",
+        "Gorou",
+        "Dori"
+      ],
+      "start": 1710280800,
+      "start_by_server": [
+        1710280800,
+        1710280800,
+        1710280800,
+        1710280800
+      ],
+      "end_by_server": [
+        1712098740,
+        1712077140,
+        1712051940,
+        1712051940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.5"
+    },
+    {
+      "id": "paimon-ba8468e41f3d5f36f7",
+      "type": "500",
+      "title": "Ode to the Dawn Breeze",
+      "featured": [
+        "Eula",
+        "Mona",
+        "Albedo",
+        "Klee",
+        "Diluc",
+        "Jean",
+        "Skyward Blade",
+        "Aquila Favonia",
+        "Beacon of the Reed Sea",
+        "Song of Broken Pines",
+        "Wolf's Gravestone",
+        "Skyward Pride",
+        "Skyward Spine",
+        "Lost Prayer to the Sacred Winds",
+        "Skyward Atlas",
+        "Hunter's Path",
+        "Skyward Harp"
+      ],
+      "featured4": [
+        "Mika",
+        "Rosaria",
+        "Sucrose",
+        "Diona",
+        "Noelle",
+        "Bennett",
+        "Fischl",
+        "Amber",
+        "Razor",
+        "Kaeya",
+        "Barbara",
+        "Lisa",
+        "The Alley Flash",
+        "Lion's Roar",
+        "Sacrificial Sword",
+        "The Flute",
+        "Favonius Sword",
+        "Rainslasher",
+        "Sacrificial Greatsword",
+        "The Bell",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Dragon's Bane",
+        "Wine and Song",
+        "Eye of Perception",
+        "Sacrificial Fragments",
+        "The Widsith",
+        "Favonius Codex",
+        "Mitternachts Waltz",
+        "Alley Hunter",
+        "Rust",
+        "Sacrificial Bow",
+        "The Stringless",
+        "Favonius Warbow"
+      ],
+      "start": 1710280800,
+      "start_by_server": [
+        1710280800,
+        1710280800,
+        1710280800,
+        1710280800
+      ],
+      "end_by_server": [
+        1712098740,
+        1712077140,
+        1712051940,
+        1712051940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.5"
+    },
+    {
+      "id": "paimon-4a21da1dea9bd91d22",
+      "type": "301",
+      "title": "Decree of the Deeps",
+      "featured": [
+        "Neuvillette",
+        "Kaedehara Kazuha"
+      ],
+      "featured4": [
+        "Barbara",
+        "Xingqiu",
+        "Yanfei"
+      ],
+      "start": 1712052000,
+      "start_by_server": [
+        1712098800,
+        1712077200,
+        1712052000,
+        1712052000
+      ],
+      "end_by_server": [
+        1713902340,
+        1713880740,
+        1713855540,
+        1713855540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.5"
+    },
+    {
+      "id": "paimon-cb45359db0d2dc2a18",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Tome of the Eternal Flow",
+        "Freedom-Sworn"
+      ],
+      "featured4": [
+        "Wine and Song",
+        "Mitternachts Waltz",
+        "The Flute",
+        "Favonius Greatsword",
+        "Favonius Lance"
+      ],
+      "start": 1712052000,
+      "start_by_server": [
+        1712098800,
+        1712077200,
+        1712052000,
+        1712052000
+      ],
+      "end_by_server": [
+        1713902340,
+        1713880740,
+        1713855540,
+        1713855540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.5"
+    },
+    {
+      "id": "paimon-aa9063ea5553ec17b1",
+      "type": "301",
+      "title": "The Hearth's Ashen Shadow",
+      "featured": [
+        "Arlecchino",
+        "Lyney"
+      ],
+      "featured4": [
+        "Freminet",
+        "Lynette",
+        "Xiangling"
+      ],
+      "start": 1713909600,
+      "start_by_server": [
+        1713909600,
+        1713909600,
+        1713909600,
+        1713909600
+      ],
+      "end_by_server": [
+        1715727540,
+        1715705940,
+        1715680740,
+        1715680740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.6"
+    },
+    {
+      "id": "paimon-ec1e9d9cc0d93363ea",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Crimson Moon's Semblance",
+        "The First Great Magic"
+      ],
+      "featured4": [
+        "The Dockhand's Assistant",
+        "Portable Power Saw",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Favonius Warbow"
+      ],
+      "start": 1713909600,
+      "start_by_server": [
+        1713909600,
+        1713909600,
+        1713909600,
+        1713909600
+      ],
+      "end_by_server": [
+        1715727540,
+        1715705940,
+        1715680740,
+        1715680740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.6"
+    },
+    {
+      "id": "paimon-4b00392f2842af5ee2",
+      "type": "301",
+      "title": "From Ashes Reborn",
+      "featured": [
+        "Wanderer",
+        "Baizhu"
+      ],
+      "featured4": [
+        "Layla",
+        "Faruzan",
+        "Beidou"
+      ],
+      "start": 1715680800,
+      "start_by_server": [
+        1715727600,
+        1715706000,
+        1715680800,
+        1715680800
+      ],
+      "end_by_server": [
+        1717531140,
+        1717509540,
+        1717484340,
+        1717484340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.6"
+    },
+    {
+      "id": "paimon-6a239273cc2df7bcc3",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Tulaytullah's Remembrance",
+        "Jadefall's Splendor"
+      ],
+      "featured4": [
+        "Prospector's Drill",
+        "Range Gauge",
+        "Favonius Sword",
+        "Rainslasher",
+        "Sacrificial Fragments"
+      ],
+      "start": 1715680800,
+      "start_by_server": [
+        1715727600,
+        1715706000,
+        1715680800,
+        1715680800
+      ],
+      "end_by_server": [
+        1717531140,
+        1717509540,
+        1717484340,
+        1717484340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.6"
+    },
+    {
+      "id": "paimon-344f57685cc47c9e68",
+      "type": "301",
+      "title": "Illuminating Lightning",
+      "featured": [
+        "Clorinde",
+        "Alhaitham"
+      ],
+      "featured4": [
+        "Sethos",
+        "Bennett",
+        "Thoma"
+      ],
+      "start": 1717538400,
+      "start_by_server": [
+        1717538400,
+        1717538400,
+        1717538400,
+        1717538400
+      ],
+      "end_by_server": [
+        1719356340,
+        1719334740,
+        1719309540,
+        1719309540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.7"
+    },
+    {
+      "id": "paimon-98c4e7b48a886c7adb",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Absolution",
+        "Light of Foliar Incision"
+      ],
+      "featured4": [
+        "Lithic Spear",
+        "Sacrificial Sword",
+        "Sacrificial Greatsword",
+        "The Widsith",
+        "The Stringless"
+      ],
+      "start": 1717538400,
+      "start_by_server": [
+        1717538400,
+        1717538400,
+        1717538400,
+        1717538400
+      ],
+      "end_by_server": [
+        1719356340,
+        1719334740,
+        1719309540,
+        1719309540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.7"
+    },
+    {
+      "id": "paimon-606500c53bda90e500",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Silvershower Heartstrings",
+        "Splendor of Tranquil Waters"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Lion's Roar",
+        "Favonius Lance",
+        "Favonius Codex",
+        "Sacrificial Bow"
+      ],
+      "start": 1719309600,
+      "start_by_server": [
+        1719356400,
+        1719334800,
+        1719309600,
+        1719309600
+      ],
+      "end_by_server": [
+        1721159940,
+        1721138340,
+        1721113140,
+        1721113140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.7"
+    },
+    {
+      "id": "paimon-866255dffb2ccd6763",
+      "type": "301",
+      "title": "Romaritime Meluserenity",
+      "featured": [
+        "Sigewinne",
+        "Furina"
+      ],
+      "featured4": [
+        "Noelle",
+        "Gaming",
+        "Rosaria"
+      ],
+      "start": 1719309600,
+      "start_by_server": [
+        1719356400,
+        1719334800,
+        1719309600,
+        1719309600
+      ],
+      "end_by_server": [
+        1721159940,
+        1721138340,
+        1721113140,
+        1721113140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.7"
+    },
+    {
+      "id": "paimon-58355fcf64f8bcf7e7",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Verdict",
+        "Key of Khaj-Nisut"
+      ],
+      "featured4": [
+        "Xiphos' Moonlight",
+        "The Bell",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Rust"
+      ],
+      "start": 1721167200,
+      "start_by_server": [
+        1721167200,
+        1721167200,
+        1721167200,
+        1721167200
+      ],
+      "end_by_server": [
+        1722985140,
+        1722963540,
+        1722938340,
+        1722938340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.8"
+    },
+    {
+      "id": "paimon-72e112dc27899728f4",
+      "type": "301",
+      "title": "In the Name of the Rosula",
+      "featured": [
+        "Navia",
+        "Nilou"
+      ],
+      "featured4": [
+        "Kirara",
+        "Kaveh",
+        "Ningguang"
+      ],
+      "start": 1721167200,
+      "start_by_server": [
+        1721167200,
+        1721167200,
+        1721167200,
+        1721167200
+      ],
+      "end_by_server": [
+        1722985140,
+        1722963540,
+        1722938340,
+        1722938340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.8"
+    },
+    {
+      "id": "paimon-73195ce4dbefa45093",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Lumidouce Elegy",
+        "Aqua Simulacra"
+      ],
+      "featured4": [
+        "Makhaira Aquamarine",
+        "Wandering Evenstar",
+        "The Flute",
+        "Favonius Lance",
+        "Favonius Warbow"
+      ],
+      "start": 1722938400,
+      "start_by_server": [
+        1722985200,
+        1722963600,
+        1722938400,
+        1722938400
+      ],
+      "end_by_server": [
+        1724788740,
+        1724767140,
+        1724741940,
+        1724741940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.8"
+    },
+    {
+      "id": "paimon-941b7516701dc683d5",
+      "type": "301",
+      "title": "Ambrosial Essence",
+      "featured": [
+        "Emilie",
+        "Yelan"
+      ],
+      "featured4": [
+        "Yanfei",
+        "Xiangling",
+        "Razor"
+      ],
+      "start": 1722938400,
+      "start_by_server": [
+        1722985200,
+        1722963600,
+        1722938400,
+        1722938400
+      ],
+      "end_by_server": [
+        1724788740,
+        1724767140,
+        1724741940,
+        1724741940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "4.8"
+    },
+    {
+      "id": "paimon-c093828d49dff8aac0",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Surf's Up",
+        "Freedom-Sworn"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "Favonius Greatsword",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "The Stringless"
+      ],
+      "start": 1724796000,
+      "start_by_server": [
+        1724796000,
+        1724796000,
+        1724796000,
+        1724796000
+      ],
+      "end_by_server": [
+        1726613940,
+        1726592340,
+        1726567140,
+        1726567140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.0"
+    },
+    {
+      "id": "paimon-e7526f6f7d764b0763",
+      "type": "301",
+      "title": "Sharktacular Surfari",
+      "featured": [
+        "Mualani",
+        "Kaedehara Kazuha"
+      ],
+      "featured4": [
+        "Kachina",
+        "Xinyan",
+        "Bennett"
+      ],
+      "start": 1724796000,
+      "start_by_server": [
+        1724796000,
+        1724796000,
+        1724796000,
+        1724796000
+      ],
+      "end_by_server": [
+        1726613940,
+        1726592340,
+        1726567140,
+        1726567140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.0"
+    },
+    {
+      "id": "paimon-3f63beb5f17a0cbca7",
+      "type": "301",
+      "title": "Seeker of Flame-Wrought Secrets",
+      "featured": [
+        "Kinich",
+        "Raiden Shogun"
+      ],
+      "featured4": [
+        "Thoma",
+        "Kujou Sara",
+        "Chevreuse"
+      ],
+      "start": 1726567200,
+      "start_by_server": [
+        1726614000,
+        1726592400,
+        1726567200,
+        1726567200
+      ],
+      "end_by_server": [
+        1728417540,
+        1728395940,
+        1728370740,
+        1728370740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.0"
+    },
+    {
+      "id": "paimon-c2657dfaa54ec445ed",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Fang of the Mountain King",
+        "Engulfing Lightning"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "Rainslasher",
+        "Favonius Lance",
+        "The Widsith",
+        "Sacrificial Bow"
+      ],
+      "start": 1726567200,
+      "start_by_server": [
+        1726614000,
+        1726592400,
+        1726567200,
+        1726567200
+      ],
+      "end_by_server": [
+        1728417540,
+        1728395940,
+        1728370740,
+        1728370740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.0"
+    },
+    {
+      "id": "paimon-64dfbe033187347d91",
+      "type": "301",
+      "title": "Forgefire's Blessing",
+      "featured": [
+        "Xilonen",
+        "Chiori"
+      ],
+      "featured4": [
+        "Dori",
+        "Candace",
+        "Collei"
+      ],
+      "start": 1728424800,
+      "start_by_server": [
+        1728424800,
+        1728424800,
+        1728424800,
+        1728424800
+      ],
+      "end_by_server": [
+        1730242740,
+        1730221140,
+        1730195940,
+        1730195940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.1"
+    },
+    {
+      "id": "paimon-a0ab7b415382e3a1c0",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Peak Patrol Song",
+        "Uraku Misugiri"
+      ],
+      "featured4": [
+        "Sturdy Bone",
+        "Mountain-Bracing Bolt",
+        "Sacrificial Greatsword",
+        "Favonius Codex",
+        "Rust"
+      ],
+      "start": 1728424800,
+      "start_by_server": [
+        1728424800,
+        1728424800,
+        1728424800,
+        1728424800
+      ],
+      "end_by_server": [
+        1730242740,
+        1730221140,
+        1730195940,
+        1730195940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.1"
+    },
+    {
+      "id": "paimon-0e2363f6bdbe8aecc4",
+      "type": "301",
+      "title": "The Moongrass' Enlightenment",
+      "featured": [
+        "Nahida",
+        "Hu Tao"
+      ],
+      "featured4": [
+        "Sethos",
+        "Xingqiu",
+        "Kuki Shinobu"
+      ],
+      "start": 1730196000,
+      "start_by_server": [
+        1730242800,
+        1730221200,
+        1730196000,
+        1730196000
+      ],
+      "end_by_server": [
+        1732046340,
+        1732024740,
+        1731999540,
+        1731999540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.1"
+    },
+    {
+      "id": "paimon-e5acd8163d9dcbe9bc",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "A Thousand Floating Dreams",
+        "Staff of Homa"
+      ],
+      "featured4": [
+        "Fruitful Hook",
+        "Lion's Roar",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Favonius Warbow"
+      ],
+      "start": 1730196000,
+      "start_by_server": [
+        1730242800,
+        1730221200,
+        1730196000,
+        1730196000
+      ],
+      "end_by_server": [
+        1732046340,
+        1732024740,
+        1731999540,
+        1731999540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.1"
+    },
+    {
+      "id": "paimon-5a9f95f8e86c1574b3",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Astral Vulture's Crimson Plumage",
+        "The First Great Magic"
+      ],
+      "featured4": [
+        "Waveriding Whirl",
+        "Flower-Wreathed Feathers",
+        "The Flute",
+        "The Bell",
+        "Favonius Lance"
+      ],
+      "start": 1732053600,
+      "start_by_server": [
+        1732053600,
+        1732053600,
+        1732053600,
+        1732053600
+      ],
+      "end_by_server": [
+        1733871540,
+        1733849940,
+        1733824740,
+        1733824740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.2"
+    },
+    {
+      "id": "paimon-5ccdffd74700b21a35",
+      "type": "301",
+      "title": "Piercing Shot's Crimson Wake",
+      "featured": [
+        "Chasca",
+        "Lyney"
+      ],
+      "featured4": [
+        "Ororon",
+        "Sucrose",
+        "Barbara"
+      ],
+      "start": 1732053600,
+      "start_by_server": [
+        1732053600,
+        1732053600,
+        1732053600,
+        1732053600
+      ],
+      "end_by_server": [
+        1733871540,
+        1733849940,
+        1733824740,
+        1733824740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.2"
+    },
+    {
+      "id": "paimon-19deb50e559eb1179e",
+      "type": "301",
+      "title": "Decree of the Deeps",
+      "featured": [
+        "Neuvillette",
+        "Zhongli"
+      ],
+      "featured4": [
+        "Shikanoin Heizou",
+        "Fischl",
+        "Yaoyao"
+      ],
+      "start": 1733824800,
+      "start_by_server": [
+        1733871600,
+        1733850000,
+        1733824800,
+        1733824800
+      ],
+      "end_by_server": [
+        1735675140,
+        1735653540,
+        1735628340,
+        1735628340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.2"
+    },
+    {
+      "id": "paimon-720ea8ca67fa589bc1",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Tome of the Eternal Flow",
+        "Vortex Vanquisher"
+      ],
+      "featured4": [
+        "Mitternachts Waltz",
+        "Favonius Sword",
+        "Favonius Greatsword",
+        "Dragon's Bane",
+        "Sacrificial Fragments"
+      ],
+      "start": 1733824800,
+      "start_by_server": [
+        1733871600,
+        1733850000,
+        1733824800,
+        1733824800
+      ],
+      "end_by_server": [
+        1735675140,
+        1735653540,
+        1735628340,
+        1735628340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.2"
+    },
+    {
+      "id": "paimon-4fcc4f81e553904661",
+      "type": "301",
+      "title": "Ancient Flame Ablaze",
+      "featured": [
+        "Mavuika",
+        "Citlali"
+      ],
+      "featured4": [
+        "Kachina",
+        "Bennett",
+        "Diona"
+      ],
+      "start": 1735682400,
+      "start_by_server": [
+        1735682400,
+        1735682400,
+        1735682400,
+        1735682400
+      ],
+      "end_by_server": [
+        1737500340,
+        1737478740,
+        1737453540,
+        1737453540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.3"
+    },
+    {
+      "id": "paimon-fa21b8af562dcde633",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "A Thousand Blazing Suns",
+        "Starcaller's Watch"
+      ],
+      "featured4": [
+        "Lithic Blade",
+        "Sacrificial Sword",
+        "Favonius Lance",
+        "Favonius Codex",
+        "The Stringless"
+      ],
+      "start": 1735682400,
+      "start_by_server": [
+        1735682400,
+        1735682400,
+        1735682400,
+        1735682400
+      ],
+      "end_by_server": [
+        1737500340,
+        1737478740,
+        1737453540,
+        1737453540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.3"
+    },
+    {
+      "id": "paimon-3d6cb362c4f21597c2",
+      "type": "301",
+      "title": "The Hearth's Ashen Shadow",
+      "featured": [
+        "Arlecchino",
+        "Clorinde"
+      ],
+      "featured4": [
+        "Lan Yan",
+        "Chevreuse",
+        "Rosaria"
+      ],
+      "start": 1737453600,
+      "start_by_server": [
+        1737500400,
+        1737478800,
+        1737453600,
+        1737453600
+      ],
+      "end_by_server": [
+        1739303940,
+        1739282340,
+        1739257140,
+        1739257140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.3"
+    },
+    {
+      "id": "paimon-7dcc0ebeb0a25d5224",
+      "type": "500",
+      "title": "Remembrance of Jade and Stone",
+      "featured": [
+        "Baizhu",
+        "Shenhe",
+        "Keqing",
+        "Ganyu",
+        "Qiqi",
+        "Tartaglia",
+        "Xiao",
+        "Primordial Jade Cutter",
+        "Summit Shaper",
+        "The Unforged",
+        "Calamity Queller",
+        "Primordial Jade Winged-Spear",
+        "Jadefall's Splendor",
+        "Memory of Dust",
+        "Polar Star",
+        "Amos' Bow"
+      ],
+      "featured4": [
+        "Gaming",
+        "Yaoyao",
+        "Yun Jin",
+        "Yanfei",
+        "Xinyan",
+        "Chongyun",
+        "Ningguang",
+        "Xingqiu",
+        "Beidou",
+        "Xiangling",
+        "Lion's Roar",
+        "Sacrificial Sword",
+        "The Flute",
+        "Favonius Sword",
+        "Lithic Blade",
+        "Rainslasher",
+        "Sacrificial Greatsword",
+        "The Bell",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Lithic Spear",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Sacrificial Fragments",
+        "The Widsith",
+        "Favonius Codex",
+        "Rust",
+        "Sacrificial Bow",
+        "The Stringless",
+        "Favonius Warbow"
+      ],
+      "start": 1737453600,
+      "start_by_server": [
+        1737500400,
+        1737478800,
+        1737453600,
+        1737453600
+      ],
+      "end_by_server": [
+        1739303940,
+        1739282340,
+        1739257140,
+        1739257140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.3"
+    },
+    {
+      "id": "paimon-8f73f513beed874180",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Crimson Moon's Semblance",
+        "Absolution"
+      ],
+      "featured4": [
+        "Lithic Spear",
+        "Lion's Roar",
+        "Rainslasher",
+        "The Widsith",
+        "Sacrificial Bow"
+      ],
+      "start": 1737453600,
+      "start_by_server": [
+        1737500400,
+        1737478800,
+        1737453600,
+        1737453600
+      ],
+      "end_by_server": [
+        1739303940,
+        1739282340,
+        1739257140,
+        1739257140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.3"
+    },
+    {
+      "id": "paimon-1eb6359893ac115642",
+      "type": "301",
+      "title": "Dawn's Drifting Reverie",
+      "featured": [
+        "Yumemizuki Mizuki",
+        "Sigewinne"
+      ],
+      "featured4": [
+        "Gorou",
+        "Sayu",
+        "Xiangling"
+      ],
+      "start": 1739311200,
+      "start_by_server": [
+        1739311200,
+        1739311200,
+        1739311200,
+        1739311200
+      ],
+      "end_by_server": [
+        1741129140,
+        1741107540,
+        1741082340,
+        1741082340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.4"
+    },
+    {
+      "id": "paimon-b772164c986c3c0fe1",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Sunny Morning Sleep-In",
+        "Silvershower Heartstrings"
+      ],
+      "featured4": [
+        "Akuoumaru",
+        "Wavebreaker's Fin",
+        "Mouun's Moon",
+        "The Flute",
+        "Eye of Perception"
+      ],
+      "start": 1739311200,
+      "start_by_server": [
+        1739311200,
+        1739311200,
+        1739311200,
+        1739311200
+      ],
+      "end_by_server": [
+        1741129140,
+        1741107540,
+        1741082340,
+        1741082340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.4"
+    },
+    {
+      "id": "paimon-079240ca999cc22d0e",
+      "type": "301",
+      "title": "Tempestuous Destiny",
+      "featured": [
+        "Wriothesley",
+        "Furina"
+      ],
+      "featured4": [
+        "Charlotte",
+        "Chongyun",
+        "Mika"
+      ],
+      "start": 1741082400,
+      "start_by_server": [
+        1741129200,
+        1741107600,
+        1741082400,
+        1741082400
+      ],
+      "end_by_server": [
+        1742932740,
+        1742911140,
+        1742885940,
+        1742885940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.4"
+    },
+    {
+      "id": "paimon-e16cd53637d8b09e0f",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Splendor of Tranquil Waters",
+        "Cashflow Supervision"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "Sacrificial Greatsword",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "Rust"
+      ],
+      "start": 1741082400,
+      "start_by_server": [
+        1741129200,
+        1741107600,
+        1741082400,
+        1741082400
+      ],
+      "end_by_server": [
+        1742932740,
+        1742911140,
+        1742885940,
+        1742885940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.4"
+    },
+    {
+      "id": "paimon-6b559ecea693ca91d1",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Vivid Notions",
+        "Crane's Echoing Call"
+      ],
+      "featured4": [
+        "Sturdy Bone",
+        "Fruitful Hook",
+        "Mountain-Bracing Bolt",
+        "Waveriding Whirl",
+        "Flower-Wreathed Feathers"
+      ],
+      "start": 1742940000,
+      "start_by_server": [
+        1742940000,
+        1742940000,
+        1742940000,
+        1742940000
+      ],
+      "end_by_server": [
+        1744757940,
+        1744736340,
+        1744711140,
+        1744711140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.5"
+    },
+    {
+      "id": "paimon-d723f8aac1b2f3be82",
+      "type": "301",
+      "title": "Cornucopia of Contention",
+      "featured": [
+        "Varesa",
+        "Xianyun"
+      ],
+      "featured4": [
+        "Iansan",
+        "Chevreuse",
+        "Gaming"
+      ],
+      "start": 1742940000,
+      "start_by_server": [
+        1742940000,
+        1742940000,
+        1742940000,
+        1742940000
+      ],
+      "end_by_server": [
+        1744757940,
+        1744736340,
+        1744711140,
+        1744711140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.5"
+    },
+    {
+      "id": "paimon-47ec73464549141fe9",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Peak Patrol Song",
+        "Elegy for the End"
+      ],
+      "featured4": [
+        "Sacrificial Sword",
+        "The Bell",
+        "Favonius Lance",
+        "Favonius Codex",
+        "Favonius Warbow"
+      ],
+      "start": 1744711200,
+      "start_by_server": [
+        1744758000,
+        1744736400,
+        1744711200,
+        1744711200
+      ],
+      "end_by_server": [
+        1746561540,
+        1746539940,
+        1746514740,
+        1746514740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.5"
+    },
+    {
+      "id": "paimon-4ae936a907b5bfa152",
+      "type": "301",
+      "title": "Forgefire's Blessing",
+      "featured": [
+        "Xilonen",
+        "Venti"
+      ],
+      "featured4": [
+        "Faruzan",
+        "Beidou",
+        "Yanfei"
+      ],
+      "start": 1744711200,
+      "start_by_server": [
+        1744758000,
+        1744736400,
+        1744711200,
+        1744711200
+      ],
+      "end_by_server": [
+        1746561540,
+        1746539940,
+        1746514740,
+        1746514740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.5"
+    },
+    {
+      "id": "paimon-6888e4fbc8c7eca5fc",
+      "type": "301",
+      "title": "La Chanson Cerise",
+      "featured": [
+        "Escoffier",
+        "Navia"
+      ],
+      "featured4": [
+        "Ifa",
+        "Ororon",
+        "Layla"
+      ],
+      "start": 1746568800,
+      "start_by_server": [
+        1746568800,
+        1746568800,
+        1746568800,
+        1746568800
+      ],
+      "end_by_server": [
+        1748386740,
+        1748365140,
+        1748339940,
+        1748339940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.6"
+    },
+    {
+      "id": "paimon-e8dbcb066765b9c335",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Symphonist of Scents",
+        "Verdict"
+      ],
+      "featured4": [
+        "The Dockhand's Assistant",
+        "Portable Power Saw",
+        "Prospector's Drill",
+        "Range Gauge",
+        "The Widsith"
+      ],
+      "start": 1746568800,
+      "start_by_server": [
+        1746568800,
+        1746568800,
+        1746568800,
+        1746568800
+      ],
+      "end_by_server": [
+        1748386740,
+        1748365140,
+        1748339940,
+        1748339940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.6"
+    },
+    {
+      "id": "paimon-92010bdc3603cc0017",
+      "type": "301",
+      "title": "Seeker of Flame-Wrought Secrets",
+      "featured": [
+        "Kinich",
+        "Raiden Shogun"
+      ],
+      "featured4": [
+        "Thoma",
+        "Kujou Sara",
+        "Lynette"
+      ],
+      "start": 1748340000,
+      "start_by_server": [
+        1748386800,
+        1748365200,
+        1748340000,
+        1748340000
+      ],
+      "end_by_server": [
+        1750190340,
+        1750168740,
+        1750143540,
+        1750143540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.6"
+    },
+    {
+      "id": "paimon-d85a4c0ab4a7c87456",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Fang of the Mountain King",
+        "Engulfing Lightning"
+      ],
+      "featured4": [
+        "Lion's Roar",
+        "Favonius Greatsword",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "The Stringless"
+      ],
+      "start": 1748340000,
+      "start_by_server": [
+        1748386800,
+        1748365200,
+        1748340000,
+        1748340000
+      ],
+      "end_by_server": [
+        1750190340,
+        1750168740,
+        1750143540,
+        1750143540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.6"
+    },
+    {
+      "id": "paimon-f883c821ae71e1b315",
+      "type": "500",
+      "title": "Thunder Rends the Plains on High",
+      "featured": [
+        "Kamisato Ayaka",
+        "Kamisato Ayato",
+        "Yoimiya",
+        "Chiori",
+        "Yae Miko",
+        "Arataki Itto",
+        "Sangonomiya Kokomi",
+        "Kaedehara Kazuha",
+        "Uraku Misugiri",
+        "Haran Geppaku Futsu",
+        "Mistsplitter Reforged",
+        "Freedom-Sworn",
+        "Redhorn Stonethresher",
+        "Kagura's Verity",
+        "Everlasting Moonglow",
+        "Thundering Pulse"
+      ],
+      "featured4": [
+        "Kuki Shinobu",
+        "Kirara",
+        "Shikanoin Heizou",
+        "Kujou Sara",
+        "Gorou",
+        "Sayu",
+        "Thoma",
+        "Lion's Roar",
+        "Sacrificial Sword",
+        "The Flute",
+        "Favonius Sword",
+        "Akuoumaru",
+        "Rainslasher",
+        "Sacrificial Greatsword",
+        "The Bell",
+        "Favonius Greatsword",
+        "Wavebreaker's Fin",
+        "Favonius Lance",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Sacrificial Fragments",
+        "The Widsith",
+        "Favonius Codex",
+        "Mouun's Moon",
+        "Rust",
+        "Sacrificial Bow",
+        "The Stringless",
+        "Favonius Warbow"
+      ],
+      "start": 1748340000,
+      "start_by_server": [
+        1748386800,
+        1748365200,
+        1748340000,
+        1748340000
+      ],
+      "end_by_server": [
+        1750190340,
+        1750168740,
+        1750143540,
+        1750143540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.6"
+    },
+    {
+      "id": "paimon-08203428c7f43c9bef",
+      "type": "301",
+      "title": "Void Star's Advent",
+      "featured": [
+        "Skirk",
+        "Shenhe"
+      ],
+      "featured4": [
+        "Dahlia",
+        "Candace",
+        "Diona"
+      ],
+      "start": 1750197600,
+      "start_by_server": [
+        1750197600,
+        1750197600,
+        1750197600,
+        1750197600
+      ],
+      "end_by_server": [
+        1752015540,
+        1751993940,
+        1751968740,
+        1751968740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.7"
+    },
+    {
+      "id": "paimon-19be4a38fe7937ea7f",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Azurelight",
+        "Calamity Queller"
+      ],
+      "featured4": [
+        "Xiphos' Moonlight",
+        "Makhaira Aquamarine",
+        "Wandering Evenstar",
+        "Favonius Lance",
+        "Sacrificial Bow"
+      ],
+      "start": 1750197600,
+      "start_by_server": [
+        1750197600,
+        1750197600,
+        1750197600,
+        1750197600
+      ],
+      "end_by_server": [
+        1752015540,
+        1751993940,
+        1751968740,
+        1751968740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.7"
+    },
+    {
+      "id": "paimon-064aaa663cc8d59995",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "A Thousand Blazing Suns",
+        "Calamity Queller"
+      ],
+      "featured4": [
+        "The Flute",
+        "Rainslasher",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "Rust"
+      ],
+      "start": 1751968800,
+      "start_by_server": [
+        1752015600,
+        1751994000,
+        1751968800,
+        1751968800
+      ],
+      "end_by_server": [
+        1753819140,
+        1753797540,
+        1753772340,
+        1753772340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.7"
+    },
+    {
+      "id": "paimon-534c6b96fcf71b2b18",
+      "type": "301",
+      "title": "Ancient Flame Ablaze",
+      "featured": [
+        "Mavuika",
+        "Emilie"
+      ],
+      "featured4": [
+        "Iansan",
+        "Yaoyao",
+        "Xiangling"
+      ],
+      "start": 1751968800,
+      "start_by_server": [
+        1752015600,
+        1751994000,
+        1751968800,
+        1751968800
+      ],
+      "end_by_server": [
+        1753819140,
+        1753797540,
+        1753772340,
+        1753772340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.7"
+    },
+    {
+      "id": "paimon-2587943d54af1b22ec",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Fractured Halo",
+        "Starcaller's Watch"
+      ],
+      "featured4": [
+        "Sturdy Bone",
+        "Mountain-Bracing Bolt",
+        "Sacrificial Greatsword",
+        "Favonius Codex",
+        "Favonius Warbow"
+      ],
+      "start": 1753826400,
+      "start_by_server": [
+        1753826400,
+        1753826400,
+        1753826400,
+        1753826400
+      ],
+      "end_by_server": [
+        1755644340,
+        1755622740,
+        1755597540,
+        1755597540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.8"
+    },
+    {
+      "id": "paimon-baaabfdef910fbf077",
+      "type": "301",
+      "title": "Astral Actuation",
+      "featured": [
+        "Ineffa",
+        "Citlali"
+      ],
+      "featured4": [
+        "Sethos",
+        "Xingqiu",
+        "Fischl"
+      ],
+      "start": 1753826400,
+      "start_by_server": [
+        1753826400,
+        1753826400,
+        1753826400,
+        1753826400
+      ],
+      "end_by_server": [
+        1755644340,
+        1755622740,
+        1755597540,
+        1755597540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.8"
+    },
+    {
+      "id": "paimon-1b49913aabe49b06e5",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Surf's Up",
+        "Astral Vulture's Crimson Plumage"
+      ],
+      "featured4": [
+        "Fruitful Hook",
+        "Waveriding Whirl",
+        "Flower-Wreathed Feathers",
+        "Favonius Sword",
+        "Favonius Lance"
+      ],
+      "start": 1755597600,
+      "start_by_server": [
+        1755644400,
+        1755622800,
+        1755597600,
+        1755597600
+      ],
+      "end_by_server": [
+        1757447940,
+        1757426340,
+        1757401140,
+        1757401140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.8"
+    },
+    {
+      "id": "paimon-4a5b20312fc6344f72",
+      "type": "301",
+      "title": "Sharktacular Surfari",
+      "featured": [
+        "Mualani",
+        "Chasca"
+      ],
+      "featured4": [
+        "Ifa",
+        "Ororon",
+        "Bennett"
+      ],
+      "start": 1755597600,
+      "start_by_server": [
+        1755644400,
+        1755622800,
+        1755597600,
+        1755597600
+      ],
+      "end_by_server": [
+        1757447940,
+        1757426340,
+        1757401140,
+        1757401140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "5.8"
+    },
+    {
+      "id": "paimon-1d9e5519ab030a5346",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Nightweaver's Looking Glass",
+        "A Thousand Floating Dreams"
+      ],
+      "featured4": [
+        "The Flute",
+        "Sacrificial Greatsword",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "The Stringless"
+      ],
+      "start": 1757455200,
+      "start_by_server": [
+        1757455200,
+        1757455200,
+        1757455200,
+        1757455200
+      ],
+      "end_by_server": [
+        1759273140,
+        1759251540,
+        1759226340,
+        1759226340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.0"
+    },
+    {
+      "id": "paimon-1f1d90de24c7053991",
+      "type": "500",
+      "title": "Roving Chalice of Dewgrass",
+      "featured": [
+        "Dehya",
+        "Alhaitham",
+        "Wanderer",
+        "Cyno",
+        "Nilou",
+        "Tighnari",
+        "Light of Foliar Incision",
+        "Key of Khaj-Nisut",
+        "Beacon of the Reed Sea",
+        "Staff of the Scarlet Sands",
+        "Tulaytullah's Remembrance",
+        "Hunter's Path"
+      ],
+      "featured4": [
+        "Sethos",
+        "Kaveh",
+        "Faruzan",
+        "Layla",
+        "Candace",
+        "Dori",
+        "Collei",
+        "Xiphos' Moonlight",
+        "Lion's Roar",
+        "Sacrificial Sword",
+        "The Flute",
+        "Favonius Sword",
+        "Makhaira Aquamarine",
+        "Rainslasher",
+        "Sacrificial Greatsword",
+        "The Bell",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Dragon's Bane",
+        "Wandering Evenstar",
+        "Eye of Perception",
+        "Sacrificial Fragments",
+        "The Widsith",
+        "Favonius Codex",
+        "Rust",
+        "Sacrificial Bow",
+        "The Stringless",
+        "Favonius Warbow"
+      ],
+      "start": 1757455200,
+      "start_by_server": [
+        1757455200,
+        1757455200,
+        1757455200,
+        1757455200
+      ],
+      "end_by_server": [
+        1759273140,
+        1759251540,
+        1759226340,
+        1759226340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.0"
+    },
+    {
+      "id": "paimon-22b0d28da8bf50fbcf",
+      "type": "301",
+      "title": "Moonsong of the Groves",
+      "featured": [
+        "Lauma",
+        "Nahida"
+      ],
+      "featured4": [
+        "Barbara",
+        "Kuki Shinobu",
+        "Kaveh"
+      ],
+      "start": 1757455200,
+      "start_by_server": [
+        1757455200,
+        1757455200,
+        1757455200,
+        1757455200
+      ],
+      "end_by_server": [
+        1759273140,
+        1759251540,
+        1759226340,
+        1759226340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.0"
+    },
+    {
+      "id": "paimon-8bf4fe8c273383d3cf",
+      "type": "301",
+      "title": "The Lone Light Knocks at Night",
+      "featured": [
+        "Flins",
+        "Yelan"
+      ],
+      "featured4": [
+        "Aino",
+        "Sucrose",
+        "Dori"
+      ],
+      "start": 1759226400,
+      "start_by_server": [
+        1759273200,
+        1759251600,
+        1759226400,
+        1759226400
+      ],
+      "end_by_server": [
+        1761087540,
+        1761065940,
+        1761040740,
+        1761040740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.0"
+    },
+    {
+      "id": "paimon-cefb8847a4f0d634c7",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Bloodsoaked Ruins",
+        "Aqua Simulacra"
+      ],
+      "featured4": [
+        "Lion's Roar",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Favonius Codex",
+        "Sacrificial Bow"
+      ],
+      "start": 1759226400,
+      "start_by_server": [
+        1759273200,
+        1759251600,
+        1759226400,
+        1759226400
+      ],
+      "end_by_server": [
+        1761087540,
+        1761065940,
+        1761040740,
+        1761040740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.0"
+    },
+    {
+      "id": "paimon-751c17ad7e4ee50707",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Reliquary of Truth",
+        "Splendor of Tranquil Waters"
+      ],
+      "featured4": [
+        "Moonweaver's Dawn",
+        "Sacrificer's Staff",
+        "Dawning Frost",
+        "The Bell",
+        "Favonius Warbow"
+      ],
+      "start": 1761084000,
+      "start_by_server": [
+        1761084000,
+        1761084000,
+        1761084000,
+        1761084000
+      ],
+      "end_by_server": [
+        1762901940,
+        1762880340,
+        1762855140,
+        1762855140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.1"
+    },
+    {
+      "id": "paimon-e868653f377e90427a",
+      "type": "301",
+      "title": "Temptation of the Crimson Sands",
+      "featured": [
+        "Nefer",
+        "Furina"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Collei",
+        "Yaoyao"
+      ],
+      "start": 1761084000,
+      "start_by_server": [
+        1761084000,
+        1761084000,
+        1761084000,
+        1761084000
+      ],
+      "end_by_server": [
+        1762901940,
+        1762880340,
+        1762855140,
+        1762855140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.1"
+    },
+    {
+      "id": "paimon-55ccb566165f7c4e3e",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Crimson Moon's Semblance",
+        "Vortex Vanquisher"
+      ],
+      "featured4": [
+        "The Dockhand's Assistant",
+        "Portable Power Saw",
+        "Range Gauge",
+        "Dragon's Bane",
+        "Sacrificial Fragments"
+      ],
+      "start": 1762855200,
+      "start_by_server": [
+        1762902000,
+        1762880400,
+        1762855200,
+        1762855200
+      ],
+      "end_by_server": [
+        1764705540,
+        1764683940,
+        1764658740,
+        1764658740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.1"
+    },
+    {
+      "id": "paimon-7c79f396929dea6179",
+      "type": "301",
+      "title": "The Hearth's Ashen Shadow",
+      "featured": [
+        "Arlecchino",
+        "Zhongli"
+      ],
+      "featured4": [
+        "Lan Yan",
+        "Rosaria",
+        "Yun Jin"
+      ],
+      "start": 1762855200,
+      "start_by_server": [
+        1762902000,
+        1762880400,
+        1762855200,
+        1762855200
+      ],
+      "end_by_server": [
+        1764705540,
+        1764683940,
+        1764658740,
+        1764658740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.1"
+    },
+    {
+      "id": "paimon-4bc29008e205a6f622",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Athame Artis",
+        "The Daybreak Chronicles"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Prospector's Drill",
+        "Wine and Song",
+        "Rainslasher",
+        "The Stringless"
+      ],
+      "start": 1764712800,
+      "start_by_server": [
+        1764712800,
+        1764712800,
+        1764712800,
+        1764712800
+      ],
+      "end_by_server": [
+        1766530740,
+        1766509140,
+        1766483940,
+        1766483940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.2"
+    },
+    {
+      "id": "paimon-75b6e365b18069eb12",
+      "type": "301",
+      "title": "Rubedo, of White Stone Born",
+      "featured": [
+        "Durin",
+        "Venti"
+      ],
+      "featured4": [
+        "Bennett",
+        "Faruzan",
+        "Jahoda"
+      ],
+      "start": 1764712800,
+      "start_by_server": [
+        1764712800,
+        1764712800,
+        1764712800,
+        1764712800
+      ],
+      "end_by_server": [
+        1766530740,
+        1766509140,
+        1766483940,
+        1766483940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.2"
+    },
+    {
+      "id": "paimon-0cc5b6f071510003f0",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Vivid Notions",
+        "Peak Patrol Song"
+      ],
+      "featured4": [
+        "Fruitful Hook",
+        "Alley Hunter",
+        "Favonius Sword",
+        "Favonius Lance",
+        "The Widsith"
+      ],
+      "start": 1766484000,
+      "start_by_server": [
+        1766530800,
+        1766509200,
+        1766484000,
+        1766484000
+      ],
+      "end_by_server": [
+        1768334340,
+        1768312740,
+        1768287540,
+        1768287540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.2"
+    },
+    {
+      "id": "paimon-fea535fd8b54b098bf",
+      "type": "301",
+      "title": "Cornucopia of Contention",
+      "featured": [
+        "Varesa",
+        "Xilonen"
+      ],
+      "featured4": [
+        "Iansan",
+        "Chevreuse",
+        "Gaming"
+      ],
+      "start": 1766484000,
+      "start_by_server": [
+        1766530800,
+        1766509200,
+        1766484000,
+        1766484000
+      ],
+      "end_by_server": [
+        1768334340,
+        1768312740,
+        1768287540,
+        1768287540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.2"
+    },
+    {
+      "id": "paimon-41f8da71ecea9d1350",
+      "type": "301",
+      "title": "Somnias a Luna",
+      "featured": [
+        "Columbina",
+        "Ineffa"
+      ],
+      "featured4": [
+        "Fischl",
+        "Sethos",
+        "Ifa"
+      ],
+      "start": 1768341600,
+      "start_by_server": [
+        1768341600,
+        1768341600,
+        1768341600,
+        1768341600
+      ],
+      "end_by_server": [
+        1770159540,
+        1770137940,
+        1770112740,
+        1770112740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.3"
+    },
+    {
+      "id": "paimon-4ac9a5a80f73f86257",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Nocturne's Curtain Call",
+        "Fractured Halo"
+      ],
+      "featured4": [
+        "Mountain-Bracing Bolt",
+        "Waveriding Whirl",
+        "Mitternachts Waltz",
+        "The Flute",
+        "Sacrificial Greatsword"
+      ],
+      "start": 1768341600,
+      "start_by_server": [
+        1768341600,
+        1768341600,
+        1768341600,
+        1768341600
+      ],
+      "end_by_server": [
+        1770159540,
+        1770137940,
+        1770112740,
+        1770112740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.3"
+    },
+    {
+      "id": "paimon-1f5d1ae73df8c9b90a",
+      "type": "301",
+      "title": "Harmonious Abundance",
+      "featured": [
+        "Zibai",
+        "Neuvillette"
+      ],
+      "featured4": [
+        "Illuga",
+        "Aino",
+        "Gorou"
+      ],
+      "start": 1770112800,
+      "start_by_server": [
+        1770159600,
+        1770138000,
+        1770112800,
+        1770112800
+      ],
+      "end_by_server": [
+        1771963140,
+        1771941540,
+        1771916340,
+        1771916340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.3"
+    },
+    {
+      "id": "paimon-d3b610281b84915e42",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Lightbearing Moonshard",
+        "Tome of the Eternal Flow"
+      ],
+      "featured4": [
+        "Xiphos' Moonlight",
+        "Favonius Greatsword",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Favonius Warbow"
+      ],
+      "start": 1770112800,
+      "start_by_server": [
+        1770159600,
+        1770138000,
+        1770112800,
+        1770112800
+      ],
+      "end_by_server": [
+        1771963140,
+        1771941540,
+        1771916340,
+        1771916340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.3"
+    },
+    {
+      "id": "paimon-6dfa2eb81dcb80840c",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Gest of the Mighty Wolf",
+        "Bloodsoaked Ruins"
+      ],
+      "featured4": [
+        "Sacrificer's Staff",
+        "Favonius Sword",
+        "Favonius Greatsword",
+        "Sacrificial Fragments",
+        "Sacrificial Bow"
+      ],
+      "start": 1771970400,
+      "start_by_server": [
+        1771970400,
+        1771970400,
+        1771970400,
+        1771970400
+      ],
+      "end_by_server": [
+        1773788340,
+        1773766740,
+        1773741540,
+        1773741540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.4"
+    },
+    {
+      "id": "paimon-7b3caef956600db416",
+      "type": "301",
+      "title": "The Northerly Wind's Song of Triumph",
+      "featured": [
+        "Varka",
+        "Flins"
+      ],
+      "featured4": [
+        "Bennett",
+        "Xiangling",
+        "Sucrose"
+      ],
+      "start": 1771970400,
+      "start_by_server": [
+        1771970400,
+        1771970400,
+        1771970400,
+        1771970400
+      ],
+      "end_by_server": [
+        1773788340,
+        1773766740,
+        1773741540,
+        1773741540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.4"
+    },
+    {
+      "id": "paimon-e63b9918c046cd5af2",
+      "type": "500",
+      "title": "Ode to the Dawn Breeze",
+      "featured": [
+        "Eula",
+        "Mona",
+        "Albedo",
+        "Klee",
+        "Diluc",
+        "Jean",
+        "Skyward Blade",
+        "Aquila Favonia",
+        "Song of Broken Pines",
+        "Wolf's Gravestone",
+        "Skyward Pride",
+        "Skyward Spine",
+        "Lost Prayer to the Sacred Winds",
+        "Skyward Atlas",
+        "Elegy for the End",
+        "Skyward Harp"
+      ],
+      "featured4": [
+        "Dahlia",
+        "Mika",
+        "Rosaria",
+        "Sucrose",
+        "Diona",
+        "Noelle",
+        "Bennett",
+        "Fischl",
+        "Amber",
+        "Razor",
+        "Kaeya",
+        "Barbara",
+        "Lisa",
+        "The Alley Flash",
+        "Lion's Roar",
+        "Sacrificial Sword",
+        "The Flute",
+        "Favonius Sword",
+        "Rainslasher",
+        "Sacrificial Greatsword",
+        "The Bell",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Dragon's Bane",
+        "Wine and Song",
+        "Eye of Perception",
+        "Sacrificial Fragments",
+        "The Widsith",
+        "Favonius Codex",
+        "Mitternachts Waltz",
+        "Alley Hunter",
+        "Rust",
+        "Sacrificial Bow",
+        "The Stringless",
+        "Favonius Warbow"
+      ],
+      "start": 1771970400,
+      "start_by_server": [
+        1771970400,
+        1771970400,
+        1771970400,
+        1771970400
+      ],
+      "end_by_server": [
+        1773788340,
+        1773766740,
+        1773741540,
+        1773741540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.0"
+    },
+    {
+      "id": "paimon-b8ec29f0ef6c7b8266",
+      "type": "301",
+      "title": "Void Star's Advent",
+      "featured": [
+        "Skirk",
+        "Escoffier"
+      ],
+      "featured4": [
+        "Dahlia",
+        "Candace",
+        "Charlotte"
+      ],
+      "start": 1773741600,
+      "start_by_server": [
+        1773788400,
+        1773766800,
+        1773741600,
+        1773741600
+      ],
+      "end_by_server": [
+        1775591940,
+        1775570340,
+        1775545140,
+        1775545140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.4"
+    },
+    {
+      "id": "paimon-c1afb51b0bc5130edd",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Azurelight",
+        "Symphonist of Scents"
+      ],
+      "featured4": [
+        "The Flute",
+        "The Bell",
+        "Favonius Lance",
+        "Favonius Codex",
+        "Rust"
+      ],
+      "start": 1773741600,
+      "start_by_server": [
+        1773788400,
+        1773766800,
+        1773741600,
+        1773741600
+      ],
+      "end_by_server": [
+        1775591940,
+        1775570340,
+        1775545140,
+        1775545140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.4"
+    },
+    {
+      "id": "paimon-6b986011fd5e9bbaab",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Golden Frostbound Oath",
+        "Astral Vulture's Crimson Plumage"
+      ],
+      "featured4": [
+        "Flower-Wreathed Feathers",
+        "Lion's Roar",
+        "Sacrificial Greatsword",
+        "Dragon's Bane",
+        "Eye of Perception"
+      ],
+      "start": 1775599200,
+      "start_by_server": [
+        1775599200,
+        1775599200,
+        1775599200,
+        1775599200
+      ],
+      "end_by_server": [
+        1777417140,
+        1777395540,
+        1777370340,
+        1777370340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.5"
+    },
+    {
+      "id": "paimon-f6a0167e55bf65a29b",
+      "type": "301",
+      "title": "Ya-hoho! Compendium",
+      "featured": [
+        "Linnea",
+        "Chasca"
+      ],
+      "featured4": [
+        "Illuga",
+        "Aino",
+        "Noelle"
+      ],
+      "start": 1775599200,
+      "start_by_server": [
+        1775599200,
+        1775599200,
+        1775599200,
+        1775599200
+      ],
+      "end_by_server": [
+        1777417140,
+        1777395540,
+        1777370340,
+        1777370340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.5"
+    },
+    {
+      "id": "paimon-152c61526ed7e8a0a0",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Nightweaver's Looking Glass",
+        "Reliquary of Truth"
+      ],
+      "featured4": [
+        "Dawning Frost",
+        "Sacrificial Sword",
+        "Rainslasher",
+        "Favonius Lance",
+        "Favonius Warbow"
+      ],
+      "start": 1777370400,
+      "start_by_server": [
+        1777417200,
+        1777395600,
+        1777370400,
+        1777370400
+      ],
+      "end_by_server": [
+        1779220740,
+        1779199140,
+        1779173940,
+        1779173940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.5"
+    },
+    {
+      "id": "paimon-7d1cf4469fed28b2c1",
+      "type": "500",
+      "title": "Dewlit Tranquility",
+      "featured": [
+        "Emilie",
+        "Clorinde",
+        "Sigewinne",
+        "Navia",
+        "Lyney",
+        "Absolution",
+        "Verdict",
+        "Lumidouce Elegy",
+        "Silvershower Heartstrings",
+        "The First Great Magic"
+      ],
+      "featured4": [
+        "Chevreuse",
+        "Charlotte",
+        "Freminet",
+        "Lynette",
+        "The Dockhand's Assistant",
+        "Lion's Roar",
+        "Sacrificial Sword",
+        "The Flute",
+        "Favonius Sword",
+        "Portable Power Saw",
+        "Rainslasher",
+        "Sacrificial Greatsword",
+        "The Bell",
+        "Favonius Greatsword",
+        "Prospector's Drill",
+        "Favonius Lance",
+        "Dragon's Bane",
+        "Eye of Perception",
+        "Sacrificial Fragments",
+        "The Widsith",
+        "Favonius Codex",
+        "Range Gauge",
+        "Rust",
+        "Sacrificial Bow",
+        "The Stringless",
+        "Favonius Warbow"
+      ],
+      "start": 1777370400,
+      "start_by_server": [
+        1777417200,
+        1777395600,
+        1777370400,
+        1777370400
+      ],
+      "end_by_server": [
+        1779220740,
+        1779199140,
+        1779173940,
+        1779173940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.5"
+    },
+    {
+      "id": "paimon-c13cf833a8e32bd749",
+      "type": "301",
+      "title": "Moonsong of the Groves",
+      "featured": [
+        "Lauma",
+        "Nefer"
+      ],
+      "featured4": [
+        "Xingqiu",
+        "Kirara",
+        "Jahoda"
+      ],
+      "start": 1777370400,
+      "start_by_server": [
+        1777417200,
+        1777395600,
+        1777370400,
+        1777370400
+      ],
+      "end_by_server": [
+        1779220740,
+        1779199140,
+        1779173940,
+        1779173940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.5"
+    },
+    {
+      "id": "paimon-164c3e4bece5431929",
+      "type": "301",
+      "title": "Angel's Reverie",
+      "featured": [
+        "Nicole",
+        "Durin"
+      ],
+      "featured4": [
+        "Prune",
+        "Fischl",
+        "Razor"
+      ],
+      "start": 1779228000,
+      "start_by_server": [
+        1779228000,
+        1779228000,
+        1779228000,
+        1779228000
+      ],
+      "end_by_server": [
+        1781045940,
+        1781024340,
+        1780999140,
+        1780999140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.6"
+    },
+    {
+      "id": "paimon-d8fdb81f69ad6e8ff4",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Angelos' Heptades",
+        "Athame Artis"
+      ],
+      "featured4": [
+        "Moonweaver's Dawn",
+        "Mitternachts Waltz",
+        "The Bell",
+        "Dragon's Bane",
+        "The Widsith"
+      ],
+      "start": 1779228000,
+      "start_by_server": [
+        1779228000,
+        1779228000,
+        1779228000,
+        1779228000
+      ],
+      "end_by_server": [
+        1781045940,
+        1781024340,
+        1780999140,
+        1780999140
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.6"
+    },
+    {
+      "id": "paimon-02390b50c7096c90e8",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Disaster and Remorse",
+        "A Thousand Blazing Suns"
+      ],
+      "featured4": [
+        "The Alley Flash",
+        "Wine and Song",
+        "Alley Hunter",
+        "Rainslasher",
+        "Favonius Lance"
+      ],
+      "start": 1780999200,
+      "start_by_server": [
+        1781046000,
+        1781024400,
+        1780999200,
+        1780999200
+      ],
+      "end_by_server": [
+        1782849540,
+        1782827940,
+        1782802740,
+        1782802740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.6"
+    },
+    {
+      "id": "paimon-8bc8aae44bfdb1f9a4",
+      "type": "301",
+      "title": "Frostedge Nocturne",
+      "featured": [
+        "Lohen",
+        "Mavuika"
+      ],
+      "featured4": [
+        "Mika",
+        "Xiangling",
+        "Bennett"
+      ],
+      "start": 1780999200,
+      "start_by_server": [
+        1781046000,
+        1781024400,
+        1780999200,
+        1780999200
+      ],
+      "end_by_server": [
+        1782849540,
+        1782827940,
+        1782802740,
+        1782802740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.6"
+    },
+    {
+      "id": "paimon-02e32982116a976bb3",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "A Teaspoon of Transcendence",
+        "Starcaller's Watch"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "Rainslasher",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "Sacrificial Bow"
+      ],
+      "start": 1782856800,
+      "start_by_server": [
+        1782856800,
+        1782856800,
+        1782856800,
+        1782856800
+      ],
+      "end_by_server": [
+        1784674740,
+        1784653140,
+        1784627940,
+        1784627940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.7"
+    },
+    {
+      "id": "paimon-9e6b8099240621ab4e",
+      "type": "500",
+      "title": "Heavenlit Prophecy",
+      "featured": [
+        "Yumemizuki Mizuki",
+        "Wriothesley",
+        "Cyno",
+        "Yae Miko",
+        "Qiqi",
+        "Sunny Morning Sleep-In",
+        "Cashflow Supervision",
+        "Staff of the Scarlet Sands",
+        "Kagura's Verity",
+        "Skyward Blade"
+      ],
+      "featured4": [
+        "Aino",
+        "Amber",
+        "Barbara",
+        "Beidou",
+        "Bennett",
+        "Candace",
+        "Charlotte",
+        "Chevreuse",
+        "Chongyun",
+        "Collei",
+        "Dahlia",
+        "Diona",
+        "Dori",
+        "Faruzan",
+        "Fischl",
+        "Freminet",
+        "Gaming",
+        "Gorou",
+        "Iansan",
+        "Ifa",
+        "Illuga",
+        "Jahoda",
+        "Kachina",
+        "Kaeya",
+        "Kaveh",
+        "Kirara",
+        "Kujou Sara",
+        "Kuki Shinobu",
+        "Lan Yan",
+        "Layla",
+        "Lisa",
+        "Lynette",
+        "Mika",
+        "Ningguang",
+        "Noelle",
+        "Ororon",
+        "Prune",
+        "Razor",
+        "Rosaria",
+        "Sayu",
+        "Sethos",
+        "Shikanoin Heizou",
+        "Sucrose",
+        "Thoma",
+        "Xiangling",
+        "Xingqiu",
+        "Xinyan",
+        "Yanfei",
+        "Yaoyao",
+        "Yun Jin",
+        "Favonius Sword",
+        "The Flute",
+        "Sacrificial Sword",
+        "Lion's Roar",
+        "Favonius Greatsword",
+        "The Bell",
+        "Sacrificial Greatsword",
+        "Rainslasher",
+        "Dragon's Bane",
+        "Favonius Lance",
+        "Favonius Codex",
+        "The Widsith",
+        "Sacrificial Fragments",
+        "Eye of Perception",
+        "Favonius Warbow",
+        "The Stringless",
+        "Sacrificial Bow",
+        "Rust"
+      ],
+      "start": 1782856800,
+      "start_by_server": [
+        1782856800,
+        1782856800,
+        1782856800,
+        1782856800
+      ],
+      "end_by_server": [
+        1784674740,
+        1784653140,
+        1784627940,
+        1784627940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.7"
+    },
+    {
+      "id": "paimon-d7b66e02ac3b6a841b",
+      "type": "301",
+      "title": "To the Looking-Glass the Mademoiselle Said",
+      "featured": [
+        "Sandrone",
+        "Citlali"
+      ],
+      "featured4": [
+        "Beidou",
+        "Diona",
+        "Freminet"
+      ],
+      "start": 1782856800,
+      "start_by_server": [
+        1782856800,
+        1782856800,
+        1782856800,
+        1782856800
+      ],
+      "end_by_server": [
+        1784674740,
+        1784653140,
+        1784627940,
+        1784627940
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.7"
+    },
+    {
+      "id": "paimon-896973aaf647a7fdd2",
+      "type": "301",
+      "title": "Somnias a Luna",
+      "featured": [
+        "Columbina",
+        "Raiden Shogun"
+      ],
+      "featured4": [
+        "Jahoda",
+        "Ororon",
+        "Sethos"
+      ],
+      "start": 1784628000,
+      "start_by_server": [
+        1784674800,
+        1784653200,
+        1784628000,
+        1784628000
+      ],
+      "end_by_server": [
+        1786478340,
+        1786456740,
+        1786431540,
+        1786431540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.7"
+    },
+    {
+      "id": "paimon-8f048f4032c4e43937",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Nocturne's Curtain Call",
+        "Engulfing Lightning"
+      ],
+      "featured4": [
+        "Waveriding Whirl",
+        "Sacrificial Sword",
+        "The Bell",
+        "Favonius Lance",
+        "Favonius Warbow"
+      ],
+      "start": 1784628000,
+      "start_by_server": [
+        1784674800,
+        1784653200,
+        1784628000,
+        1784628000
+      ],
+      "end_by_server": [
+        1786478340,
+        1786456740,
+        1786431540,
+        1786431540
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "6.7"
+    },
+    {
+      "id": "paimon-04b46d6bb6db7d3118",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Whitelake Frostfeather",
+        "Crimson Moon's Semblance"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "The Bell",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "Rust"
+      ],
+      "start": 1786485600,
+      "start_by_server": [
+        1786485600,
+        1786485600,
+        1786485600,
+        1786485600
+      ],
+      "end_by_server": [
+        1788303540,
+        1788281940,
+        1788256740,
+        1788256740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.0"
+    },
+    {
+      "id": "paimon-ad10a53cb0c95526a3",
+      "type": "301",
+      "title": "Swan's Shadow in Silken Ice",
+      "featured": [
+        "Odette",
+        "Arlecchino"
+      ],
+      "featured4": [
+        "Alyosha",
+        "Sucrose",
+        "Lynette"
+      ],
+      "start": 1786485600,
+      "start_by_server": [
+        1786485600,
+        1786485600,
+        1786485600,
+        1786485600
+      ],
+      "end_by_server": [
+        1788303540,
+        1788281940,
+        1788256740,
+        1788256740
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.0"
+    },
+    {
+      "id": "7.0-phase-1-arlecchino",
+      "type": "301",
+      "title": "The Hearth's Ashen Shadow",
+      "featured": [
+        "Arlecchino"
+      ],
+      "featured4": [
+        "Alyosha",
+        "Sucrose",
+        "Lynette"
+      ],
+      "start": 1786503600,
+      "start_by_server": [
+        1786503600,
+        1786503600,
+        1786503600,
+        1786503600
+      ],
+      "end_by_server": [
+        1788303600,
+        1788282000,
+        1788256800,
+        1788256800
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/165610",
+      "version": "7.0"
+    },
+    {
+      "id": "7.0-phase-1-odette",
+      "type": "301",
+      "title": "Swan's Shadow in Silken Ice",
+      "featured": [
+        "Odette"
+      ],
+      "featured4": [
+        "Alyosha",
+        "Sucrose",
+        "Lynette"
+      ],
+      "start": 1786503600,
+      "start_by_server": [
+        1786503600,
+        1786503600,
+        1786503600,
+        1786503600
+      ],
+      "end_by_server": [
+        1788303600,
+        1788282000,
+        1788256800,
+        1788256800
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/165610",
+      "version": "7.0"
+    },
+    {
+      "id": "7.0-phase-1-weapons",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Whitelake Frostfeather",
+        "Crimson Moon's Semblance"
+      ],
+      "featured4": [
+        "Favonius Sword",
+        "The Bell",
+        "Dragon's Bane",
+        "Sacrificial Fragments",
+        "Rust"
+      ],
+      "start": 1786503600,
+      "start_by_server": [
+        1786503600,
+        1786503600,
+        1786503600,
+        1786503600
+      ],
+      "end_by_server": [
+        1788303600,
+        1788282000,
+        1788256800,
+        1788256800
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/165610",
+      "version": "7.0"
+    },
+    {
+      "id": "paimon-14ec9478ae1f03e49c",
+      "type": "301",
+      "title": "The Lone Light Knocks at Night",
+      "featured": [
+        "Flins",
+        "Ineffa"
+      ],
+      "featured4": [
+        "Aino",
+        "Iansan",
+        "Lan Yan"
+      ],
+      "start": 1788256800,
+      "start_by_server": [
+        1788303600,
+        1788282000,
+        1788256800,
+        1788256800
+      ],
+      "end_by_server": [
+        1790107140,
+        1790085540,
+        1790060340,
+        1790060340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.0"
+    },
+    {
+      "id": "paimon-faf5cae3b48574f30d",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Bloodsoaked Ruins",
+        "Fractured Halo"
+      ],
+      "featured4": [
+        "The Flute",
+        "Favonius Greatsword",
+        "Favonius Lance",
+        "Eye of Perception",
+        "The Stringless"
+      ],
+      "start": 1788256800,
+      "start_by_server": [
+        1788303600,
+        1788282000,
+        1788256800,
+        1788256800
+      ],
+      "end_by_server": [
+        1790107140,
+        1790085540,
+        1790060340,
+        1790060340
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.0"
+    },
+    {
+      "id": "paimon-02b1520f8f27c8bb4a",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Beyond the Chrysalis",
+        "Hymn of the Maelstrom"
+      ],
+      "featured4": [
+        "New Bough",
+        "Winter's Heavy Heart",
+        "Breezeborne Refrain",
+        "Favonius Greatsword",
+        "Dragon's Bane"
+      ],
+      "start": 1790114400,
+      "start_by_server": [
+        1790114400,
+        1790114400,
+        1790114400,
+        1790114400
+      ],
+      "end_by_server": [
+        1791932399,
+        1791910799,
+        1791885599,
+        1791885599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.1"
+    },
+    {
+      "id": "paimon-dddbdd597be35686c0",
+      "type": "301",
+      "title": "When Warm Winds Cavort",
+      "featured": [
+        "Vesna",
+        "Vodyanitsa"
+      ],
+      "featured4": [
+        "Diona",
+        "Faruzan",
+        "Chongyun"
+      ],
+      "start": 1790114400,
+      "start_by_server": [
+        1790114400,
+        1790114400,
+        1790114400,
+        1790114400
+      ],
+      "end_by_server": [
+        1791932399,
+        1791910799,
+        1791885599,
+        1791885599
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.1"
+    },
+    {
+      "id": "7.1-phase1-character-1",
+      "type": "301",
+      "title": "When Warm Winds Cavort",
+      "featured": [
+        "Vesna"
+      ],
+      "start": 1790132400,
+      "end_by_server": [
+        1791932340,
+        1791910740,
+        1791885540,
+        1791885540
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166228"
+    },
+    {
+      "id": "7.1-phase1-character-2",
+      "type": "301",
+      "title": "Surging Ballad",
+      "featured": [
+        "Vodyanitsa"
+      ],
+      "start": 1790132400,
+      "end_by_server": [
+        1791932340,
+        1791910740,
+        1791885540,
+        1791885540
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166228"
+    },
+    {
+      "id": "7.1-phase1-weapon",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Beyond the Chrysalis",
+        "Hymn of the Maelstrom"
+      ],
+      "start": 1790132400,
+      "end_by_server": [
+        1791932340,
+        1791910740,
+        1791885540,
+        1791885540
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166228"
+    },
+    {
+      "id": "7.1-phase-2-escoffier",
+      "type": "301",
+      "title": "La Chanson Cerise",
+      "featured": [
+        "Escoffier"
+      ],
+      "featured4": [
+        "Dahlia",
+        "Candace",
+        "Mika"
+      ],
+      "start": 1791885600,
+      "start_by_server": [
+        1791932400,
+        1791910800,
+        1791885600,
+        1791885600
+      ],
+      "end_by_server": [
+        1793736000,
+        1793714400,
+        1793689200,
+        1793689200
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166634",
+      "version": "7.1"
+    },
+    {
+      "id": "7.1-phase-2-skirk",
+      "type": "301",
+      "title": "Void Star's Advent",
+      "featured": [
+        "Skirk"
+      ],
+      "featured4": [
+        "Dahlia",
+        "Candace",
+        "Mika"
+      ],
+      "start": 1791885600,
+      "start_by_server": [
+        1791932400,
+        1791910800,
+        1791885600,
+        1791885600
+      ],
+      "end_by_server": [
+        1793736000,
+        1793714400,
+        1793689200,
+        1793689200
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166634",
+      "version": "7.1"
+    },
+    {
+      "id": "7.1-phase-2-weapons",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Azurelight",
+        "Symphonist of Scents"
+      ],
+      "featured4": [
+        "Sturdy Bone",
+        "Sacrificial Greatsword",
+        "Favonius Lance",
+        "The Widsith",
+        "Sacrificial Bow"
+      ],
+      "start": 1791885600,
+      "start_by_server": [
+        1791932400,
+        1791910800,
+        1791885600,
+        1791885600
+      ],
+      "end_by_server": [
+        1793736000,
+        1793714400,
+        1793689200,
+        1793689200
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166634",
+      "version": "7.1"
+    },
+    {
+      "id": "paimon-40e840f49cf2a08b7f",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Azurelight",
+        "Symphonist of Scents"
+      ],
+      "featured4": [
+        "Sturdy Bone",
+        "Sacrificial Greatsword",
+        "Favonius Lance",
+        "The Widsith",
+        "Sacrificial Bow"
+      ],
+      "start": 1791885600,
+      "start_by_server": [
+        1791932400,
+        1791910800,
+        1791885600,
+        1791885600
+      ],
+      "end_by_server": [
+        1793735999,
+        1793714399,
+        1793689199,
+        1793689199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.1"
+    },
+    {
+      "id": "paimon-7072a28c8ad8110214",
+      "type": "301",
+      "title": "Void Star's Advent",
+      "featured": [
+        "Skirk",
+        "Escoffier"
+      ],
+      "featured4": [
+        "Dahlia",
+        "Candace",
+        "Mika"
+      ],
+      "start": 1791885600,
+      "start_by_server": [
+        1791932400,
+        1791910800,
+        1791885600,
+        1791885600
+      ],
+      "end_by_server": [
+        1793735999,
+        1793714399,
+        1793689199,
+        1793689199
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.1"
+    },
+    {
+      "id": "paimon-7a7a5fec62721db9be",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Starsealed Edict",
+        "Splendor of Tranquil Waters"
+      ],
+      "featured4": [
+        "The Dockhand's Assistant",
+        "Prospector's Drill",
+        "Dawning Frost",
+        "Rainslasher",
+        "Rust"
+      ],
+      "start": 1793743200,
+      "start_by_server": [
+        1793743200,
+        1793743200,
+        1793743200,
+        1793743200
+      ],
+      "end_by_server": [
+        1795561199,
+        1795539599,
+        1795514399,
+        1795514399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.2"
+    },
+    {
+      "id": "paimon-ec755ef41345d01346",
+      "type": "301",
+      "title": "Myriad Patterns Unfold",
+      "featured": [
+        "Mitya",
+        "Furina"
+      ],
+      "featured4": [
+        "Valeriy",
+        "Charlotte",
+        "Rosaria"
+      ],
+      "start": 1793743200,
+      "start_by_server": [
+        1793743200,
+        1793743200,
+        1793743200,
+        1793743200
+      ],
+      "end_by_server": [
+        1795561199,
+        1795539599,
+        1795514399,
+        1795514399
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.2"
+    },
+    {
+      "id": "7.2-phase-1-furina",
+      "type": "301",
+      "title": "Chanson of Many Waters",
+      "featured": [
+        "Furina"
+      ],
+      "featured4": [
+        "Valeriy",
+        "Charlotte",
+        "Rosaria"
+      ],
+      "start": 1793761200,
+      "start_by_server": [
+        1793761200,
+        1793761200,
+        1793761200,
+        1793761200
+      ],
+      "end_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
+      "version": "7.2"
+    },
+    {
+      "id": "7.2-phase-1-mitya",
+      "type": "301",
+      "title": "Myriad Patterns Unfold",
+      "featured": [
+        "Mitya"
+      ],
+      "featured4": [
+        "Valeriy",
+        "Charlotte",
+        "Rosaria"
+      ],
+      "start": 1793761200,
+      "start_by_server": [
+        1793761200,
+        1793761200,
+        1793761200,
+        1793761200
+      ],
+      "end_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
+      "version": "7.2"
+    },
+    {
+      "id": "7.2-phase-1-weapons",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Starsealed Edict",
+        "Splendor of Tranquil Waters"
+      ],
+      "featured4": [
+        "The Dockhand's Assistant",
+        "Prospector's Drill",
+        "Dawning Frost",
+        "Rainslasher",
+        "Rust"
+      ],
+      "start": 1793761200,
+      "start_by_server": [
+        1793761200,
+        1793761200,
+        1793761200,
+        1793761200
+      ],
+      "end_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
+      "version": "7.2"
+    },
+    {
+      "id": "paimon-8060ccc86742e56882",
+      "type": "301",
+      "title": "Harmonious Abundance",
+      "featured": [
+        "Zibai",
+        "Linnea"
+      ],
+      "featured4": [
+        "Illuga",
+        "Aino",
+        "Ningguang"
+      ],
+      "start": 1795514400,
+      "start_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "end_by_server": [
+        1797364799,
+        1797343199,
+        1797317999,
+        1797317999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.2"
+    },
+    {
+      "id": "paimon-d9619b36e92468458b",
+      "type": "500",
+      "title": "Names Forged Beneath Blazing Skies",
+      "featured": [
+        "Varesa",
+        "Chasca",
+        "Xilonen",
+        "Mualani",
+        "Kinich",
+        "Vivid Notions",
+        "Astral Vulture's Crimson Plumage",
+        "Peak Patrol Song",
+        "Surf's Up",
+        "Fang of the Mountain King"
+      ],
+      "featured4": [
+        "Ifa",
+        "Iansan",
+        "Ororon",
+        "Kachina",
+        "Flower-Wreathed Feathers",
+        "Waveriding Whirl",
+        "Mountain-Bracing Bolt",
+        "Fruitful Hook",
+        "Sturdy Bone",
+        "Rust",
+        "Sacrificial Bow",
+        "The Stringless",
+        "Favonius Warbow",
+        "Eye of Perception",
+        "Sacrificial Fragments",
+        "The Widsith",
+        "Favonius Codex",
+        "Favonius Lance",
+        "Dragon's Bane",
+        "Rainslasher",
+        "Sacrificial Greatsword",
+        "The Bell",
+        "Favonius Greatsword",
+        "Lion's Roar",
+        "Sacrificial Sword",
+        "The Flute",
+        "Favonius Sword"
+      ],
+      "start": 1795514400,
+      "start_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "end_by_server": [
+        1797364799,
+        1797343199,
+        1797317999,
+        1797317999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.2"
+    },
+    {
+      "id": "paimon-e4825756f9e8726a9b",
+      "type": "302",
+      "title": "Epitome Invocation",
+      "featured": [
+        "Lightbearing Moonshard",
+        "Golden Frostbound Oath"
+      ],
+      "featured4": [
+        "Portable Power Saw",
+        "Range Gauge",
+        "Sacrificial Sword",
+        "Favonius Lance",
+        "Eye of Perception"
+      ],
+      "start": 1795514400,
+      "start_by_server": [
+        1795561200,
+        1795539600,
+        1795514400,
+        1795514400
+      ],
+      "end_by_server": [
+        1797364799,
+        1797343199,
+        1797317999,
+        1797317999
+      ],
+      "source": "https://github.com/MadeBaruna/paimon-moe/blob/main/src/data/banners.js",
+      "version": "7.2"
+    }
+  ]
+}
