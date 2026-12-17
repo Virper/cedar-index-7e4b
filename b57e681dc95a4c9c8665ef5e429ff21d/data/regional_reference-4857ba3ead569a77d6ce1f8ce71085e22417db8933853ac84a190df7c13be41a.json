@@ -1,0 +1,1112 @@
+{
+  "snapshot": "Luna VI",
+  "maxima": [
+    [
+      "Mondstadt:",
+      518,
+      17,
+      51
+    ],
+    [
+      "Liyue:",
+      1132,
+      47,
+      81
+    ],
+    [
+      "Visitors on the Icy Mountain",
+      234,
+      16,
+      32
+    ],
+    [
+      "Thunder and Eternity - Series I",
+      357,
+      35,
+      21
+    ],
+    [
+      "Thunder and Eternity - Series II",
+      204,
+      29,
+      7
+    ],
+    [
+      "Chronicles of the Sea of Fog",
+      169,
+      16,
+      9
+    ],
+    [
+      "The Light of Day",
+      185,
+      18,
+      39
+    ],
+    [
+      "Chasmlighter",
+      248,
+      20,
+      36
+    ],
+    [
+      "Rainforest of Lore",
+      575,
+      45,
+      54
+    ],
+    [
+      "Gilded Desert - Series I",
+      354,
+      52,
+      52
+    ],
+    [
+      "Gilded Desert - Series II",
+      290,
+      37,
+      27
+    ],
+    [
+      "Blessed Hamada",
+      256,
+      26,
+      20
+    ],
+    [
+      "Dew-White Springs (I)",
+      344,
+      53,
+      42
+    ],
+    [
+      "Dew-White Springs (II)",
+      243,
+      28,
+      13
+    ],
+    [
+      "Dew-White Springs (III)",
+      207,
+      30,
+      13
+    ],
+    [
+      "Chenyu",
+      333,
+      63,
+      20
+    ],
+    [
+      "Rhapsodia",
+      151,
+      33,
+      7
+    ],
+    [
+      "Fire and Competition (I)",
+      411,
+      17,
+      null
+    ],
+    [
+      "Fire and Competition (II)",
+      202,
+      11,
+      null
+    ],
+    [
+      "Sacred Mountain",
+      217,
+      14,
+      null
+    ],
+    [
+      "Summer of Ash",
+      169,
+      32,
+      null
+    ],
+    [
+      "Wanderings (I)",
+      299,
+      13,
+      null
+    ],
+    [
+      "Wanderings (II)",
+      229,
+      7,
+      null
+    ],
+    [
+      "Demon Mountain",
+      222,
+      37,
+      4
+    ]
+  ],
+  "order": [
+    "Mondstadt:",
+    "Visitors on the Icy Mountain",
+    "Demon Mountain",
+    "Liyue:",
+    "Chasmlighter",
+    "Chenyu",
+    "Thunder and Eternity - Series I",
+    "Thunder and Eternity - Series II",
+    "Chronicles of the Sea of Fog",
+    "The Light of Day",
+    "Rainforest of Lore",
+    "Gilded Desert - Series I",
+    "Gilded Desert - Series II",
+    "Blessed Hamada",
+    "Dew-White Springs (I)",
+    "Dew-White Springs (II)",
+    "Dew-White Springs (III)",
+    "Rhapsodia",
+    "Fire and Competition (I)",
+    "Fire and Competition (II)",
+    "Sacred Mountain",
+    "Summer of Ash",
+    "Wanderings (I)",
+    "Wanderings (II)",
+    "Unfettered Crescent",
+    "Snezhnaya:"
+  ],
+  "sources": {
+    "chests": "https://genshin-impact.fandom.com/wiki/Chest",
+    "trials": "https://genshin-impact.fandom.com/wiki/Time_Trial_Challenge",
+    "seelie": "https://genshin-impact.fandom.com/wiki/Seelie"
+  },
+  "statues": {
+    "schema_version": 1,
+    "checked_at": "2026-11-06",
+    "source": "https://genshin-impact.fandom.com/wiki/Statue_of_The_Seven",
+    "regions": [
+      {
+        "id": "mondstadt",
+        "name": "Mondstadt",
+        "element": "Anemo",
+        "oculus": "Anemoculus",
+        "color": "#7bdcc4",
+        "costs": [
+          1,
+          2,
+          4,
+          6,
+          7,
+          8,
+          10,
+          12,
+          15
+        ],
+        "title": "Statue of The Seven",
+        "art": "mondstadt"
+      },
+      {
+        "id": "liyue",
+        "name": "Liyue",
+        "element": "Geo",
+        "oculus": "Geoculus",
+        "color": "#e8bd70",
+        "costs": [
+          2,
+          4,
+          8,
+          12,
+          14,
+          16,
+          20,
+          24,
+          30
+        ],
+        "title": "Statue of The Seven",
+        "art": "liyue"
+      },
+      {
+        "id": "inazuma",
+        "name": "Inazuma",
+        "element": "Electro",
+        "oculus": "Electroculus",
+        "color": "#b7a0ee",
+        "costs": [
+          10,
+          12,
+          15,
+          18,
+          20,
+          22,
+          25,
+          28,
+          30
+        ],
+        "title": "Statue of The Seven",
+        "art": "inazuma"
+      },
+      {
+        "id": "sumeru",
+        "name": "Sumeru",
+        "element": "Dendro",
+        "oculus": "Dendroculus",
+        "color": "#acd47d",
+        "costs": [
+          20,
+          22,
+          25,
+          28,
+          30,
+          32,
+          35,
+          38,
+          40
+        ],
+        "title": "Statue of The Seven",
+        "art": "sumeru"
+      },
+      {
+        "id": "fontaine",
+        "name": "Fontaine",
+        "element": "Hydro",
+        "oculus": "Hydroculus",
+        "color": "#7cbde9",
+        "costs": [
+          20,
+          22,
+          25,
+          28,
+          30,
+          32,
+          35,
+          38,
+          40
+        ],
+        "title": "Statue of The Seven",
+        "art": "fontaine"
+      },
+      {
+        "id": "natlan",
+        "name": "Natlan",
+        "element": "Pyro",
+        "oculus": "Pyroculus",
+        "color": "#f09b78",
+        "costs": [
+          20,
+          22,
+          25,
+          28,
+          30,
+          32,
+          35,
+          38,
+          40
+        ],
+        "title": "Statue of The Seven",
+        "art": "natlan"
+      },
+      {
+        "id": "nod_krai",
+        "name": "Nod-Krai",
+        "element": "Moon",
+        "oculus": "Lunoculus",
+        "color": "#d4bdeb",
+        "costs": [
+          20,
+          22,
+          25,
+          28,
+          30,
+          32,
+          35,
+          38,
+          40
+        ],
+        "title": "Statue of the New Moon",
+        "art": "nod_krai"
+      },
+      {
+        "id": "snezhnaya",
+        "name": "Snezhnaya",
+        "element": "Cryo",
+        "oculus": "Cryoculus",
+        "color": "#a6dce7",
+        "costs": [
+          20,
+          22,
+          25,
+          28,
+          30,
+          32,
+          35,
+          38,
+          40
+        ],
+        "title": "Statue of The Seven",
+        "art": "snezhnaya"
+      }
+    ]
+  },
+  "offerings": {
+    "schema_version": 1,
+    "entries": [
+      {
+        "id": "frostbearing_tree",
+        "name": "Frostbearing Tree",
+        "region": "Mondstadt · Dragonspine",
+        "currency": "Crimson Agate",
+        "start_level": 1,
+        "max_level": 12,
+        "cap_status": "confirmed",
+        "costs": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Frostbearing_Tree%27s_Gratitude",
+        "checked_at": "2026-11-07",
+        "notes": "Starts at level 1. Crimson Wish unlocks at level 8 and supplies further Crimson Agate. The 110 required is the offering total, not the number of overworld collectibles.",
+        "manual_reason": "",
+        "color": "#d98596"
+      },
+      {
+        "id": "sacred_sakura",
+        "name": "Sacred Sakura",
+        "region": "Inazuma",
+        "currency": "Electro Sigil",
+        "start_level": 0,
+        "max_level": 50,
+        "cap_status": "confirmed",
+        "costs": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Sacred_Sakura%27s_Favor",
+        "checked_at": "2026-11-07",
+        "notes": "",
+        "manual_reason": "",
+        "color": "#aa8bd7"
+      },
+      {
+        "id": "lumenstone_adjuvant",
+        "name": "Lumenstone Adjuvant",
+        "region": "Liyue · The Chasm",
+        "currency": "Lumenspar",
+        "start_level": 0,
+        "max_level": 10,
+        "cap_status": "confirmed",
+        "costs": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Enhance_the_Lumenstone_Adjuvant",
+        "checked_at": "2026-11-07",
+        "notes": "Also requires 3 Lumenstone Ore in total, at levels 2, 6 and 8.",
+        "manual_reason": "Record your achieved level manually: Lumenspar alone does not verify the required Lumenstone Ore.",
+        "color": "#8fbfdf"
+      },
+      {
+        "id": "tree_of_dreams",
+        "name": "Tree of Dreams",
+        "region": "Sumeru",
+        "currency": "Dendro Sigil",
+        "start_level": 0,
+        "max_level": 50,
+        "cap_status": "confirmed",
+        "costs": [
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Vanarana%27s_Favor",
+        "checked_at": "2026-11-07",
+        "notes": "",
+        "manual_reason": "",
+        "color": "#a9c787"
+      },
+      {
+        "id": "amrita_pool",
+        "name": "Amrita Pool",
+        "region": "Sumeru · Girdle of the Sands",
+        "currency": "Plume of Purifying Light",
+        "start_level": 0,
+        "max_level": 6,
+        "cap_status": "confirmed",
+        "costs": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/The_Gift_of_Amrita",
+        "checked_at": "2026-11-07",
+        "notes": "Six offerings, 36 Plumes in total. The level here means offerings completed.",
+        "manual_reason": "",
+        "color": "#b5c4e9"
+      },
+      {
+        "id": "fountain_of_lucine",
+        "name": "Fountain of Lucine",
+        "region": "Fontaine",
+        "currency": "Hydro Sigil",
+        "start_level": 0,
+        "max_level": 50,
+        "cap_status": "confirmed",
+        "costs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Fountain_of_Lucine%27s_Accolades",
+        "checked_at": "2026-11-07",
+        "notes": "",
+        "manual_reason": "",
+        "color": "#81b7df"
+      },
+      {
+        "id": "rainjade",
+        "name": "Votive Rainjade",
+        "region": "Liyue · Chenyu Vale",
+        "currency": "Spirit Carp",
+        "start_level": 0,
+        "max_level": 10,
+        "cap_status": "confirmed",
+        "costs": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Rainjade%27s_Benediction",
+        "checked_at": "2026-11-07",
+        "notes": "",
+        "manual_reason": "",
+        "color": "#84c8b5"
+      },
+      {
+        "id": "tablet_of_tona",
+        "name": "Tablet of Tona",
+        "region": "Natlan",
+        "currency": "Pyro Sigil",
+        "start_level": 0,
+        "max_level": 50,
+        "cap_status": "confirmed",
+        "costs": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Tona%27s_Flame%27s_Restitution",
+        "checked_at": "2026-11-07",
+        "notes": "",
+        "manual_reason": "",
+        "color": "#e8a179"
+      },
+      {
+        "id": "primal_flame",
+        "name": "Primal Flame Resonance",
+        "region": "Natlan · Ochkanatlan",
+        "currency": "Blazing Flint Ore",
+        "start_level": 0,
+        "max_level": 6,
+        "cap_status": "confirmed",
+        "costs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Primal_Flame_Resonance",
+        "checked_at": "2026-11-07",
+        "notes": "Offer at the Throne of the Primal Fire. Unlocking the throne and the Traveler rewards still follows the in-game quest requirements.",
+        "manual_reason": "",
+        "color": "#e8a179"
+      },
+      {
+        "id": "memory_core",
+        "name": "Memory Core",
+        "region": "Mondstadt · Temple of Space",
+        "currency": "Memory Factor",
+        "start_level": 0,
+        "max_level": 10,
+        "cap_status": "confirmed",
+        "costs": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "source": "https://genshin-impact.fandom.com/wiki/Temple_of_Space%3A_Memory_Core",
+        "checked_at": "2026-11-07",
+        "notes": "Exploration gates: 10% for level 1, 50% for level 5, and 90% for level 10.",
+        "manual_reason": "Record your achieved level manually: Memory Factors alone do not verify the exploration gates.",
+        "color": "#c5a4d5"
+      },
+      {
+        "id": "shadow_realm_analyzer",
+        "name": "Shadow Realm Analyzer",
+        "region": "Snezhnaya",
+        "currency": "Shadow Wingdrop",
+        "start_level": 0,
+        "max_level": 5,
+        "cap_status": "reported",
+        "costs": [],
+        "source": "https://gamertagmythras.com/blog/genshin-impact/genshin-shadow-realm-guide",
+        "checked_at": "2026-11-07",
+        "notes": "Level 5 is reported in available guides; the current cap needs independent confirmation. Sources disagree about whether the Wingdrop numbers are cumulative or per level. No spending or remaining-total calculation is made. You can record a higher observed level.",
+        "manual_reason": "Requirements are not sufficiently verified. Record the level and counts shown in your game.",
+        "color": "#a994df"
+      }
+    ]
+  },
+  "exploration_maps": [
+    {
+      "bytes": 2038610,
+      "floors": [
+        {
+          "id": "29",
+          "name": "Gloomy Path in the Woods"
+        },
+        {
+          "id": "30",
+          "name": "Zohrah Mushroom's Prison"
+        },
+        {
+          "id": "31",
+          "name": "Zohrah Mushroom's Sanctum"
+        },
+        {
+          "id": "45",
+          "name": "Chatrakam Cave: Northern Underground Ruins"
+        },
+        {
+          "id": "125",
+          "name": "Chatrakam Cave: Southern Cavern"
+        }
+      ],
+      "id": "hoyo-2-154",
+      "name": "Avidya Forest",
+      "nation": "sumeru",
+      "sha256": "2bfad740f699aeb551c5095b2514607ab393eaca886ddbe47dbd6dffafd2e5f6",
+      "source_digest": "0bb3d6bde33f1c1355e871da16e0b6c5357057ba544d4d1eb5698a2a214a55a2"
+    },
+    {
+      "bytes": 1055229,
+      "floors": [
+        {
+          "id": "53",
+          "name": "Valley of Dahri, Mountain Interior: Northeast Cavern"
+        },
+        {
+          "id": "64",
+          "name": "Madinat al-Nuhas"
+        },
+        {
+          "id": "65",
+          "name": "Hangeh Afrasiyab"
+        },
+        {
+          "id": "105",
+          "name": "Hangeh Afrasiyab: Lower Level"
+        },
+        {
+          "id": "106",
+          "name": "Madinat al-Nuhas: Lower Level"
+        }
+      ],
+      "id": "hoyo-2-204",
+      "name": "Gavireh Lajavard",
+      "nation": "sumeru",
+      "sha256": "ae493c0fcd200a76f81601bd1a43b73d7af6e89159192a2508e5894383730196",
+      "source_digest": "691e476c6c9015d436c34e8615197bd9ddcadcd612903da030fb4af50b1e191f"
+    },
+    {
+      "bytes": 598739,
+      "floors": [
+        {
+          "id": "151",
+          "name": "Carp's Rest"
+        }
+      ],
+      "id": "hoyo-2-240",
+      "name": "Mt. Laixin",
+      "nation": "liyue",
+      "sha256": "14281a4f965d55f4f317d94471edf9f6691f83cf2ddcc9fffc0cae08cecb0a59",
+      "source_digest": "320de73ef1754eafaf0a82b45fed2e58149893999d7536744e39f325f2f6c9c1"
+    },
+    {
+      "bytes": 2098291,
+      "floors": [
+        {
+          "id": "148",
+          "name": "Adeptus's Repose"
+        },
+        {
+          "id": "150",
+          "name": "Chenlong Cleft Courtyard"
+        },
+        {
+          "id": "155",
+          "name": "Huangcong Grounds"
+        },
+        {
+          "id": "156",
+          "name": "Lingshu Courtyard"
+        }
+      ],
+      "id": "hoyo-2-242",
+      "name": "Chenyu Vale: Southern Mountain",
+      "nation": "liyue",
+      "sha256": "330b61efed6f8a0837683b7bcc68c9c7994644583f8ac8fc88449d366142f5a7",
+      "source_digest": "ef2a003e7cf2c4ab7b12344ceb580e9d22d15e6f878f210084960cf9c17cb123"
+    },
+    {
+      "bytes": 750023,
+      "floors": [
+        {
+          "id": "152",
+          "name": "Ancient Cave"
+        },
+        {
+          "id": "153",
+          "name": "Wangshan Hall, Main Hall"
+        },
+        {
+          "id": "154",
+          "name": "Wangshan Hall, Secret Chamber"
+        }
+      ],
+      "id": "hoyo-2-243",
+      "name": "Chenyu Vale: Upper Vale",
+      "nation": "liyue",
+      "sha256": "9dc7a89ac2164fddf25e45127f276018c5fa03837e7934f020f5f8d297ac54d8",
+      "source_digest": "7e0950620c705de6ee038282bd8062274f16ff9df8bc98742ab979a2f1adcab8"
+    },
+    {
+      "bytes": 1389548,
+      "floors": [
+        {
+          "id": "173",
+          "name": "Heart of the Smoky Mountain"
+        },
+        {
+          "id": "175",
+          "name": "Stadium of the Sacred Flame: Fair and Temple"
+        },
+        {
+          "id": "176",
+          "name": "Stadium of the Sacred Flame: Warrior's Rest Area"
+        },
+        {
+          "id": "199",
+          "name": "Cavern of the Legendary Mural - 1"
+        },
+        {
+          "id": "200",
+          "name": "Cavern of the Legendary Mural - 2"
+        },
+        {
+          "id": "201",
+          "name": "Cavern of the Legendary Mural - 3"
+        }
+      ],
+      "id": "hoyo-2-271",
+      "name": "Basin of Unnumbered Flames",
+      "nation": "natlan",
+      "sha256": "738705da891659e7026ccadf002c56b12b4817602a5725885daa653ce622aed2",
+      "source_digest": "81fd839f4a635f64e9b52637006cabf98685907270032aee29bcb86d60fcf5be"
+    },
+    {
+      "bytes": 1518276,
+      "floors": [
+        {
+          "id": "174",
+          "name": "Land of Myriad Megaliths"
+        },
+        {
+          "id": "183",
+          "name": "Settlement of the Children of Echoes"
+        },
+        {
+          "id": "189",
+          "name": "Rift in the Mountains"
+        },
+        {
+          "id": "190",
+          "name": "Waterlogged Ruins"
+        },
+        {
+          "id": "191",
+          "name": "Sacred Path Trial Ruins: Entrance Hall"
+        },
+        {
+          "id": "192",
+          "name": "Sacred Path Trial Ruins: Place of Parting Vows"
+        }
+      ],
+      "id": "hoyo-2-272",
+      "name": "Tequemecan Valley",
+      "nation": "natlan",
+      "sha256": "e1c68ba608df6d35d56fbee0a7d9ec5ce0e50f492aeabd5d65390d74957aa9a5",
+      "source_digest": "93a0ec88b219b33b08daa3009a903c827953fca286de80cb93a2b8a375428bb7"
+    },
+    {
+      "bytes": 1483376,
+      "floors": [
+        {
+          "id": "343",
+          "name": "Hall of the Tsar's Palace"
+        },
+        {
+          "id": "344",
+          "name": "Hanging Corridor"
+        },
+        {
+          "id": "345",
+          "name": "Spiraling Tower"
+        },
+        {
+          "id": "346",
+          "name": "Where the Hidden Door Was Knocked"
+        },
+        {
+          "id": "347",
+          "name": "Once, The Court of Bliss"
+        },
+        {
+          "id": "359",
+          "name": "Underground Tributary"
+        },
+        {
+          "id": "360",
+          "name": "Hidden Tributary"
+        }
+      ],
+      "id": "hoyo-2-370",
+      "name": "White Birch Snowgrave",
+      "nation": "snezhnaya",
+      "sha256": "7ffe8a5664c24963f59fd30a0a4fe87f4cfecda504d1fa74fa56b6ed46509f45",
+      "source_digest": "6138e272cbd8ee070e148d4affde245f5d4634849847cde290b3ac10ff584b65"
+    },
+    {
+      "bytes": 2741821,
+      "floors": [
+        {
+          "id": "349",
+          "name": "Novokitezhgrad"
+        },
+        {
+          "id": "350",
+          "name": "Underground Rail Station"
+        },
+        {
+          "id": "351",
+          "name": "Kresnik Kristall Mines"
+        },
+        {
+          "id": "352",
+          "name": "Depths of the Mine"
+        },
+        {
+          "id": "353",
+          "name": "Hidden Hoard"
+        },
+        {
+          "id": "354",
+          "name": "Rift Torn Open by Calamity"
+        },
+        {
+          "id": "356",
+          "name": "Crystal-Tree Grotto"
+        },
+        {
+          "id": "357",
+          "name": "Waterway to the Falls"
+        },
+        {
+          "id": "365",
+          "name": "Bootleggers' Hideout"
+        },
+        {
+          "id": "369",
+          "name": "Valley of the Tower in Shadow"
+        },
+        {
+          "id": "370",
+          "name": "Where Shadows Drift and Flow in the Mine Depths"
+        }
+      ],
+      "id": "hoyo-2-385",
+      "name": "Novokitezhgrad",
+      "nation": "snezhnaya",
+      "sha256": "6a6dc493752b0e0f1e452e79c8d5917e3688d3f0ce93cdace85dcdbc7488e028",
+      "source_digest": "199454488425c72d245f88b6f462f061e2db4f1002343d141382e70b00035d33"
+    },
+    {
+      "bytes": 2496709,
+      "floors": [
+        {
+          "id": "361",
+          "name": "Mountain-Piercing Fissure"
+        },
+        {
+          "id": "362",
+          "name": "Palace of Glacial Reflections"
+        },
+        {
+          "id": "363",
+          "name": "Hollow of the Ancient Scaled One_L1"
+        },
+        {
+          "id": "364",
+          "name": "Hollow of the Ancient Scaled One_L2"
+        },
+        {
+          "id": "366",
+          "name": "Ruins Beyond the Mirror"
+        },
+        {
+          "id": "367",
+          "name": "Hall Beyond the Mirror"
+        },
+        {
+          "id": "368",
+          "name": "Corridor Beyond the Mirror"
+        },
+        {
+          "id": "372",
+          "name": "Abandoned Station_B1"
+        },
+        {
+          "id": "373",
+          "name": "Abandoned Station_B2"
+        }
+      ],
+      "id": "hoyo-2-386",
+      "name": "Wingspan Peak",
+      "nation": "snezhnaya",
+      "sha256": "6ad720883cb0950ad2b3abcd54969d721916ba48459f4d19276292baaeb69bec",
+      "source_digest": "5cae02fc8ed50dfc2c773fd35c2a1edeaba9d3573d884c09790fb47a5e94326b"
+    }
+  ]
+}
